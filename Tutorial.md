@@ -88,5 +88,14 @@ class User extends Model
 
 }
 ```
-User class is mapped to the **users** table, primary key defaults to **id**.
+User class is mapped to the **users** table, primary key defaults to **id** and sequence to **users_id_seq**.
 Parameters **fields** defines columns that will be exposed as model attributes.
+You pass additional options to override the default mapping.
+```
+        parent::__construct(array(
+            'table' => 'other_name'
+            'primaryKey' => 'other_id',
+            'sequence' => 'other_sequence'
+            'attributes' => $attributes,
+            'fields' => array('login', 'password')));
+```

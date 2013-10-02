@@ -88,3 +88,5 @@ class User extends Model
 
 }
 ```
+User class is mapped to the **users** table, primary key defaults to **id**.
+Parameters **fields** defines columns that will be exposed as model attributes.

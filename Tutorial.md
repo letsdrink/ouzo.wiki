@@ -1,0 +1,22 @@
+# Creating the application
+We’re going to create a new Ouzo app called myproject.
+
+We will start with the default skeleton.
+
+`composer.phar create-project letsdrink/ouzo-app:dev-master myproject`
+
+This will create an Ouzo application called myproject in a directory called myproject.
+
+Now we have to update the configuration in `myproject/config/prod/ConfigPanel.php`
+
+We need to configure the application path:
+`$config['global']['prefix_system'] = '/myproject';`
+
+and db connection:
+
+```$config['db']['dbname'] = 'app';
+$config['db']['user'] = 'thulium_1';
+$config['db']['pass'] = '';
+$config['db']['driver'] = 'pgsql';
+$config['db']['host'] = '127.0.0.1';
+$config['db']['port'] = '5432';```

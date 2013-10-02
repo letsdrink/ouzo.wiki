@@ -35,3 +35,13 @@ This will run the default migration and create default tables.
 
 At this point, you can open [http://localhost/myproject](http://localhost/myproject) in your browser.
 You can click around and test sample user management.
+
+
+## Skeleton app explained
+
+Let's walk through the code and see how it works.
+
+File myproject/config/routes.php contains configuration of routing.
+You can run `php shell.php \\Routes` to see all routs exposed by your app.
+
+`Route::get('/', 'users#index');` instructs ouzo that requests to '/' are handled by method **index** in **UsersController**.

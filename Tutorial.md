@@ -45,7 +45,7 @@ File myproject/config/routes.php contains configuration of routing.
 You can run `php shell.php \\Routes` to see all routs exposed by your app.
 
 `Route::get('/', 'users#index');` instructs ouzo that requests to '/' are handled by method **index** in **UsersController**.
-```
+```php
 class UsersController extends Controller
 {
     public function init()
@@ -60,4 +60,9 @@ class UsersController extends Controller
     }
 ...
 ```
-Function **init** sets layout used
+Function **init** sets layout used by this controller. The default layout adds "Ouzo Framework!" banner and includes bootstrap files.
+
+
+In the **index** function, we fetch and assign all users to the **users** view variable.
+In the next line we render a view. By default view name is derived from controller and method name. In this case it will be `Users/index` which means file `view/Users/index.phtml` will be used.
+You can render other views by passing a parameter to the render method.

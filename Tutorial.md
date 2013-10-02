@@ -33,5 +33,5 @@ This will run the default migration and create default tables.
 
 //TODO apache config
 
-At this point, you can open http://localhost/myproject in your browser.
+At this point, you can open [http://localhost/myproject](http://localhost/myproject) in your browser.
 You can click around and test sample user management.

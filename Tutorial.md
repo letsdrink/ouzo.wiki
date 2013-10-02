@@ -69,4 +69,22 @@ You can access this variable in a view as a field ($this->users).
 In the next line we render a view. By default view name is derived from controller and method names. In this case it will be `Users/index` which means file `view/Users/index.phtml` will be used.
 You can render other views by passing a parameter to the render method.
 
+Let's see our model.
+```php
+class User extends Model
+{
+    function __construct($attributes = array())
+    {
+        parent::__construct(array(
+            'attributes' => $attributes,
+            'fields' => array('login', 'password')));
+    }
 
+    public function validate()
+    {
+        parent::validate();
+        $this->validateNotBlank($this->login, 'Login cannot be blank');
+    }
+
+}
+```

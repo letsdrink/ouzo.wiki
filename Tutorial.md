@@ -45,3 +45,19 @@ File myproject/config/routes.php contains configuration of routing.
 You can run `php shell.php \\Routes` to see all routs exposed by your app.
 
 `Route::get('/', 'users#index');` instructs ouzo that requests to '/' are handled by method **index** in **UsersController**.
+```
+class UsersController extends Controller
+{
+    public function init()
+    {
+        $this->layout->setLayout('sample_layout');
+    }
+
+    public function index()
+    {
+        $this->view->users = User::all();
+        $this->view->render();
+    }
+...
+```
+

@@ -14,16 +14,20 @@ We need to configure the application path:
 
 and db connection:
 
-`
+```
 $config['db']['dbname'] = 'app';
-
 $config['db']['user'] = 'user';
-
 $config['db']['pass'] = 'passwd';
-
 $config['db']['driver'] = 'pgsql';
-
 $config['db']['host'] = '127.0.0.1';
-
 $config['db']['port'] = '5432';
-`
+```
+
+Make sure that the db exists. If you use postgres, you can type these commands in the terminal:
+`createdb -e -O user app`
+
+Next, we have to prepare the db schema:
+`./db.sh db:migrate`
+
+This will run the default migration and create default tables.
+

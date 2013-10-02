@@ -14,9 +14,16 @@ We need to configure the application path:
 
 and db connection:
 
-```$config['db']['dbname'] = 'app';
-$config['db']['user'] = 'thulium_1';
-$config['db']['pass'] = '';
+`
+$config['db']['dbname'] = 'app';
+
+$config['db']['user'] = 'user';
+
+$config['db']['pass'] = 'passwd';
+
 $config['db']['driver'] = 'pgsql';
+
 $config['db']['host'] = '127.0.0.1';
-$config['db']['port'] = '5432';```
+
+$config['db']['port'] = '5432';
+`

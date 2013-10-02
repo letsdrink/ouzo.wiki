@@ -14,7 +14,7 @@ We need to configure the application path:
 
 and db connection:
 
-```
+```php
 $config['db']['dbname'] = 'app';
 $config['db']['user'] = 'user';
 $config['db']['pass'] = 'passwd';
@@ -60,4 +60,4 @@ class UsersController extends Controller
     }
 ...
 ```
-
+Function **init** sets layout used

@@ -38,3 +38,26 @@ Route::any('/users/show_items' 'users#show_items');
 ```
 
 HTTP request must be one of `GET` or `POST`.
+
+## Allow all route
+
+```php
+Route::allowAll('/api', 'api');
+```
+
+This type of the route give possibility to call any action in `api` controller without specify request method. E.g. fitting requests will be:
+
+* `GET /api/method1`
+* `POST /api/method2`
+* `DELETE /api/method3`
+
+# Route parameters
+
+In _Ouzo_ you can use parametrized URLs.
+
+```php
+Route::get('/users/show/id/:id/name/:name' 'users#show');
+```
+
+This route provide mapping between HTTP verbs to controller and action. Parameters will be available in `$this->params` as map - `[id => value, name => value]`. E.g.:
+`GET /users/show/id/12/name/John` will dispatch to `users` controller, `show` action and map of parameters `[id => 12, name => John]`.

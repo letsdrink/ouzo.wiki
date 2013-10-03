@@ -61,3 +61,37 @@ Route::get('/users/show/id/:id/name/:name' 'users#show');
 
 This route provide mapping between HTTP verbs to controller and action. Parameters will be available in `$this->params` as map - `[id => value, name => value]`. E.g.:
 `GET /users/show/id/12/name/John` will dispatch to `users` controller, `show` action and map of parameters `[id => 12, name => John]`.
+
+# Resource route
+
+This type of routing make easier building RESTful controllers. To made controller RESTful register type of router:
+
+```php
+Route::resource('phones');
+```
+
+This route create default REST routings:
+
+```php
++-----------+------------------+----------------+--------------------+
+| Verb      | Path             | Action         | Used for           |
++-----------+------------------+----------------+--------------------+
+| GET       | /phones          | phones#index   | phonesPath()       |
+| GET       | /phones/fresh    | phones#name    | freshPhonePath()   |
+| POST      | /phones          | phones#create  | phonesPath()       |
+| GET       | /phones/:id      | phones#show    | phonePath($id)     |
+| GET       | /phones/:id/edit | phones#edit    | editPhonePath($id) |
+| PATCH/PUT | /phones/:id      | phones#update  | phonePath($id)     |
+| DELETE    | /phones/:id      | phones#destroy | phonePath($id)     |
++-----------+------------------+----------------+--------------------+
+```
+
+
+
+
+
+
+
+
+
+

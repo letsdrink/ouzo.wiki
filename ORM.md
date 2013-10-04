@@ -9,3 +9,7 @@
 # Fetch
 
 # Count
+
+# Has one
+
+# Belongs to

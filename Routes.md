@@ -77,7 +77,7 @@ This route create default REST routings:
 | Verb      | Path             | Action         | Used for           |
 +-----------+------------------+----------------+--------------------+
 | GET       | /phones          | phones#index   | phonesPath()       |
-| GET       | /phones/fresh    | phones#name    | freshPhonePath()   |
+| GET       | /phones/fresh    | phones#fresh   | freshPhonePath()   |
 | POST      | /phones          | phones#create  | phonesPath()       |
 | GET       | /phones/:id      | phones#show    | phonePath($id)     |
 | GET       | /phones/:id/edit | phones#edit    | editPhonePath($id) |
@@ -86,9 +86,43 @@ This route create default REST routings:
 +-----------+------------------+----------------+--------------------+
 ```
 
+# Options
 
+## except
 
+It is also possible to exclude some actions from routing. In option parameter you must define an array of methods that will be excepted.
 
+```php
+Route::allowAll('/api', 'api', array('except' => array('new', 'select')));
+```
+
+## as
+
+You can rename generated routes using `as` option:
+
+```php
+Route::get('/agents', 'agents#index', array('as' => 'my_name'));
+```
+
+# Shell tool
+
+## Listing defined routes
+
+_Ouzo_ provide command tool to displaying defined routes. You can execute `php shell.php \\Routes` terminal command to produce output with registered routes. This is sample part of defined routes:
+
+```php
+	               indexAgentsPath 	 ANY        /agents/index                            agents#index
+	                    phonesPath 	 GET        /phones                                  phones#index
+	                freshPhonePath 	            /phones/fresh                            phones#fresh
+	                 editPhonePath 	            /phones/:id/edit                         phones#edit
+	                     phonePath 	            /phones/:id                              phones#show
+	                    phonesPath 	 POST       /phones                                  phones#create
+	                     phonePath 	 PUT        /phones/:id                              phones#update
+	                     phonePath 	 PATCH      /phones/:id                              phones#update
+	                     phonePath 	 DELETE     /phones/:id                              phones#destroy
+	                    myNamePath 	 GET        /agents                                  agents#index
+	                showAgentsPath 	            /agents/show/id/:id/call_id/:call_id     agents#show
+```
 
 
 

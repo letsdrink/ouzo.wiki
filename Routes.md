@@ -124,7 +124,41 @@ _Ouzo_ provide command tool to displaying defined routes. You can execute `php s
 	                showAgentsPath 	            /agents/show/id/:id/call_id/:call_id     agents#show
 ```
 
+This tool can display routes per controller. Used with `-c` parameter - `php shell.php \\Routes -c="phones"`, produces output:
 
+```php
+	                    phonesPath 	 GET        /phones                                  phones#index
+	                freshPhonePath 	            /phones/fresh                            phones#fresh
+	                 editPhonePath 	            /phones/:id/edit                         phones#edit
+	                     phonePath 	            /phones/:id                              phones#show
+	                    phonesPath 	 POST       /phones                                  phones#create
+	                     phonePath 	 PUT        /phones/:id                              phones#update
+	                     phonePath 	 PATCH      /phones/:id                              phones#update
+	                     phonePath 	 DELETE     /phones/:id                              phones#destroy
+
+```
+
+## Generating the UriHelper functions
+
+Route tool can generate `UriHelper` functions too. Used with `-g`, parameter create or overwrite file `application/helper/GeneratedUriHelper.php` which should be included in `UriHelper.php` in the same location. To generate use `php shell.php \\Routes -g`. E.g.:
+
+Route: 
+
+```php
+Route::get('/agents', 'agents#index', array('as' => 'my_name'));
+```
+
+Displayed:
+
+```php
+myNamePath 	 GET        /agents                                  agents#index
+```
+
+Can be used in application:
+
+```php
+$agentsUrl = myNamePatch();
+```
 
 
 

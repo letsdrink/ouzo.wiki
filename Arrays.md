@@ -1,5 +1,3 @@
-# Arrays
-
 ## all
 This method allow you call predicate at all of array elements, all must return `true` value.
 ```php
@@ -28,3 +26,37 @@ Array
     [20] => 3
 )
 ```
+
+## flatten
+
+## findKeyByValue
+
+## any
+
+## first
+
+## last
+
+## firstOrNull
+
+## getValue
+
+## filterByAllowedKeys
+
+## filterByKeys
+
+## groupBy
+
+## orderBy
+
+## mapKeys
+
+## map
+
+## filter
+
+## toArray
+
+## randElement
+
+## combine

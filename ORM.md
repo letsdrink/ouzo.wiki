@@ -1,15 +1,20 @@
-# Where
+# Model definition
+## Relations
+## Belongs to
+## Has one
+## Has many
 
-# Join
+# Working with model objects
+## Creating new instances
+## Saving and updating
+## Validation
+## Fetching objects
 
-# With
+# Query builder
+## Where
+## Join
+## With
+## Count
 
-# Create
 
-# Fetch
 
-# Count
-
-# Has one
-
-# Belongs to

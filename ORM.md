@@ -1,5 +1,6 @@
 # Model definition
 
+This code will map _Category_ class to a _categories_ table with _id_ as a primary key and one column _name_.
 ```
 class Category extends Model
 {
@@ -7,11 +8,10 @@ class Category extends Model
     {
         parent::__construct(array(
             'attributes' => $attributes,
-            'fields' => array('name', 'id_parent')
+            'fields' => array('name')
         ));
     }
 }
-
 ```
 
 

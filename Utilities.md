@@ -8,8 +8,7 @@ $all = Arrays::all($array, function ($element) {
 	return $element < 3;
 });
 ```
-Return:
-`true`
+Return: `true`
 
 ## toMap
 This method create associative array using key and value functions on array elements.

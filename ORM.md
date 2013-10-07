@@ -13,7 +13,7 @@ class Category extends Model
     }
 }
 ```
-_Model_ construct accepts the followin parameters:
+_Model_ constructor accepts the following parameters:
 * 'table' - defaults to pluralized class name. E.g. customer_orders for CustomerOrder
 * 'primaryKey' - defaults to 'id'
 * 'sequence' - defaults to 'table_primaryKey_seq'

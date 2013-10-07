@@ -157,7 +157,7 @@ myNamePath 	 GET        /agents                                  agents#index
 Can be used in application:
 
 ```php
-$agentsUrl = myNamePatch();
+$agentsUrl = myNamePath();
 ```
 
 

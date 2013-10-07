@@ -1,6 +1,8 @@
 ## all
 This method allow you call predicate at all of array elements, all must return `true` value.
+
 **Parameters:** `array $elements`, `$predicate`
+
 **Example:**
 ```php
 $array = array(1, 2);
@@ -8,6 +10,7 @@ $all = Arrays::all($array, function ($element) {
 	return $element < 3;
 });
 ```
+
 **Return:** `true`
 
 ## toMap

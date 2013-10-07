@@ -11,7 +11,7 @@ $all = Arrays::all($array, function ($element) {
 });
 ```
 
-**Return:** `true`
+**Result:** `true`
 
 ## toMap
 This method creates associative array using key and value functions on array elements.
@@ -28,7 +28,7 @@ $map = Arrays::toMap($array, function ($elem) {
 }); 
 ```
 
-**Return:**
+**Result:**
 ```
 Array
 (
@@ -55,7 +55,7 @@ $array = array(
 $key = Arrays::findKeyByValue($array, 0);
 ```
 
-**Return:** `k3`
+**Result:** `k3`
 
 ## any
 Returns true if at least one element in the array satisfies the predicate.
@@ -70,7 +70,7 @@ $any = Arrays::any($array, function ($element) {
 });
 ```
 
-**Return:** `true`
+**Result:** `true`
 
 ## first
 This method returns the first value in the given array .
@@ -83,7 +83,7 @@ $array = array('one', 'two' 'three');
 $first = Arrays::first($array);
 ```
 
-**Return:** `one`
+**Result:** `one`
 
 ## last
 

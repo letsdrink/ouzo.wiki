@@ -41,6 +41,10 @@ Array
 
 ## findKeyByValue
 This method search key in array using value as search parameter.
+
+**Parameters:** `array $array`, `$value`
+
+**Example:**
 ```php
 $array = array(
 	'k1' => 4,
@@ -50,7 +54,8 @@ $array = array(
 );
 $key = Arrays::findKeyByValue($array, 0);
 ```
-Return: `k3`
+
+**Return:** `k3`
 
 ## any
 

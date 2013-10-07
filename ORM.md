@@ -17,9 +17,9 @@ _Model_ constructor accepts the following parameters:
 * 'table' - defaults to pluralized class name. E.g. customer_orders for CustomerOrder
 * 'primaryKey' - defaults to 'id'
 * 'sequence' - defaults to 'table_primaryKey_seq'
-* 'hasMany' => array('name' => array('class' => 'Class', 'foreignKey' => 'foreignKey'))
-* 'hasOne' => array('name' => array('class' => 'Class', 'foreignKey' => 'foreignKey'))
-* 'belongsTo' => array('name' => array('class' => 'Class'))
+* 'hasMany' specification of a has-many relation e.g. array('name' => array('class' => 'Class', 'foreignKey' => 'foreignKey'))
+* 'hasOne' specification of a has-one relation e.g. array('name' => array('class' => 'Class', 'foreignKey' => 'foreignKey'))
+* 'belongsTo' specification of a belongs-to relation e.g. array('name' => array('class' => 'Class', 'foreignKey' => 'foreignKey'))
 * 'fields' - mapped column names
 * 'attributes' -  array of column => value
 

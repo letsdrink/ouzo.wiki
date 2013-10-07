@@ -1,8 +1,8 @@
 # Model definition
 ## Relations
-## Belongs to
-## Has one
-## Has many
+### Belongs to
+### Has one
+### Has many
 
 # Working with model objects
 ## Creating new instances

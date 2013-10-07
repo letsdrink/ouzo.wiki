@@ -30,6 +30,17 @@ Array
 ## flatten
 
 ## findKeyByValue
+This method search key in array using value as search parameter.
+```php
+$array = array(
+	'k1' => 4,
+	'k2' => 'd',
+	'k3' => 0,
+	9 => 'p'
+);
+$key = Arrays::findKeyByValue($array, 0);
+```
+Return: `k3`
 
 ## any
 

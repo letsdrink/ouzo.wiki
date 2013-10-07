@@ -1,20 +1,12 @@
 # Model definition
-
-'table' - defaults to pluralized class name. E.g. customer_orders for CustomerOrder
-
-'primaryKey' - defaults to 'id'
-
-'sequence' - defaults to 'table_primaryKey_seq'
-
-'hasMany' => array('name' => array('class' => 'Class', 'foreignKey' => 'foreignKey'))
-
-'hasOne' => array('name' => array('class' => 'Class', 'foreignKey' => 'foreignKey'))
-
-'belongsTo' => array('name' => array('class' => 'Class'))
-
-'fields' - mapped column names
-
-'attributes' -  array of column => value
+* 'table' - defaults to pluralized class name. E.g. customer_orders for CustomerOrder
+* 'primaryKey' - defaults to 'id'
+* 'sequence' - defaults to 'table_primaryKey_seq'
+* 'hasMany' => array('name' => array('class' => 'Class', 'foreignKey' => 'foreignKey'))
+* 'hasOne' => array('name' => array('class' => 'Class', 'foreignKey' => 'foreignKey'))
+* 'belongsTo' => array('name' => array('class' => 'Class'))
+* 'fields' - mapped column names
+* 'attributes' -  array of column => value
 
 
 
@@ -35,5 +27,4 @@
 ## Join
 ## With
 ## Count
-
 

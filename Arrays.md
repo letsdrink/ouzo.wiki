@@ -73,7 +73,7 @@ $any = Arrays::any($array, function ($element) {
 **Return:** `true`
 
 ## first
-This method return the first value in the given array .
+This method returns the first value in the given array .
 
 **Parameters:** `array $elements`
 

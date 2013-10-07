@@ -15,6 +15,10 @@ $all = Arrays::all($array, function ($element) {
 
 ## toMap
 This method create associative array using key and value functions on array elements.
+
+**Parameters:** array $elements, $keyFunction[, $valueFunction = null]
+
+**Example:**
 ```php
 $array = range(1, 2);
 $map = Arrays::toMap($array, function ($elem) {
@@ -23,7 +27,8 @@ $map = Arrays::toMap($array, function ($elem) {
 	return $elem + 1;
 }); 
 ```
-Return:
+
+**Return:**
 ```
 Array
 (

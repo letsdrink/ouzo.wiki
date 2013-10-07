@@ -58,7 +58,7 @@ $key = Arrays::findKeyByValue($array, 0);
 **Return:** `k3`
 
 ## any
-This method check predicate on all element in array, at lest one of element must return `true`.
+This method check predicate on all element in array, at least one of element must return `true`.
 
 **Parameters:** `array $elements`, `$predicate`
 
@@ -73,6 +73,17 @@ $any = Arrays::any($array, function ($element) {
 **Return:** `true`
 
 ## first
+This method return first array value.
+
+**Parameters:** `array $elements`
+
+**Example:**
+```php
+$array = array('one', 'two' 'three');
+$first = Arrays::first($array);
+```
+
+**Return:** `one`
 
 ## last
 

@@ -16,7 +16,7 @@ $all = Arrays::all($array, function ($element) {
 ## toMap
 This method create associative array using key and value functions on array elements.
 
-**Parameters:** array $elements, $keyFunction[, $valueFunction = null]
+**Parameters:** `array $elements`, `$keyFunction`, `$valueFunction = null`
 
 **Example:**
 ```php

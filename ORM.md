@@ -1,4 +1,23 @@
 # Model definition
+
+```
+class Category extends Model
+{
+    public function __construct($attributes = array())
+    {
+        parent::__construct(array(
+            'attributes' => $attributes,
+            'fields' => array('name', 'id_parent')
+        ));
+    }
+}
+
+```
+
+
+
+
+
 * 'table' - defaults to pluralized class name. E.g. customer_orders for CustomerOrder
 * 'primaryKey' - defaults to 'id'
 * 'sequence' - defaults to 'table_primaryKey_seq'
@@ -27,4 +46,3 @@
 ## Join
 ## With
 ## Count
-

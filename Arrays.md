@@ -58,6 +58,19 @@ $key = Arrays::findKeyByValue($array, 0);
 **Return:** `k3`
 
 ## any
+This method check predicate on all element in array, at lest one of element must return `true`.
+
+**Parameters:** `array $elements`, `$predicate`
+
+**Example:**
+```php
+$array = array('a', true, 'c');
+$any = Arrays::any($array, function ($element) {
+	return is_bool($element);
+});
+```
+
+**Return:** `true`
 
 ## first
 

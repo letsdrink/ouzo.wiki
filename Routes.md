@@ -1,11 +1,11 @@
 # Concept of routings
-When your application receives some request e.g.:
+When your application receives a request e.g.:
 
 ```
 GET /users/12
 ```
 
-it need to match correct controller and action with parameters. This case can be serve by the following route rule:
+it needs to be matched to a controller and action. This case can be served by the following route rule:
 
 ```php
 Route::get('/users/:id', 'users#show');
@@ -13,7 +13,7 @@ Route::get('/users/:id', 'users#show');
 
 This request will be dispatched to the `users` controller's and `show` action with `[id => 12]` in `params`.
 
-# Basic types of the routing
+# Basic types of routes
 
 ## GET route
 
@@ -21,7 +21,7 @@ This request will be dispatched to the `users` controller's and `show` action wi
 Route::get('/users/add' 'users#add');
 ```
 
-HTTP request method must be `GET`, then router find `users` controller and `add` action.
+HTTP request method must be `GET`, then router finds `users` controller and `add` action.
 
 ## POST route
 
@@ -29,7 +29,7 @@ HTTP request method must be `GET`, then router find `users` controller and `add`
 Route::post('/users/create' 'users#create');
 ```
 
-HTTP request method must be `POST`, then router find `users` controller and `create` action. POST parameters are also available in `$this->params`.
+HTTP request method must be `POST`, then router finds `users` controller and `create` action. POST parameters are also available in `$this->params`.
 
 ## Any route
 
@@ -45,7 +45,7 @@ HTTP request must be one of `GET` or `POST`.
 Route::allowAll('/api', 'api');
 ```
 
-This type of the route give possibility to call any action in `api` controller without specify request method. E.g. fitting requests will be:
+This type of route allows you to map an action in `api` controller to all http methods. E.g. the following request will be accepted:
 
 * `GET /api/method1`
 * `POST /api/method2`
@@ -59,18 +59,18 @@ In _Ouzo_ you can use parametrized URLs.
 Route::get('/users/show/id/:id/name/:name' 'users#show');
 ```
 
-This route provide mapping between HTTP verbs to controller and action. Parameters will be available in `$this->params` as map - `[id => value, name => value]`. E.g.:
+This route provides mapping between HTTP verbs to controller and action. Parameters will be available in `$this->params` as map - `[id => value, name => value]`. E.g.:
 `GET /users/show/id/12/name/John` will dispatch to `users` controller, `show` action and map of parameters `[id => 12, name => John]`.
 
 # Resource route
 
-This type of routing make easier building RESTful controllers. To made controller RESTful register type of router:
+This type of route simplifies mapping of RESTful controllers. 
 
 ```php
 Route::resource('phones');
 ```
 
-This route create default REST routings:
+This route creates a default REST routing:
 
 ```php
 +-----------+------------------+----------------+--------------------+
@@ -90,7 +90,7 @@ This route create default REST routings:
 
 ## except
 
-It is also possible to exclude some actions from routing. In option parameter you must define an array of methods that will be excepted.
+It is possible to exclude some actions from routing. 'except' parameter specifies methods that will be excluded.
 
 ```php
 Route::allowAll('/api', 'api', array('except' => array('new', 'select')));
@@ -108,7 +108,7 @@ Route::get('/agents', 'agents#index', array('as' => 'my_name'));
 
 ## Listing defined routes
 
-_Ouzo_ provide command tool to displaying defined routes. You can execute `php shell.php \\Routes` terminal command to produce output with registered routes. This is sample part of defined routes:
+_Ouzo_ provides a command tool to display all defined routes. You can execute `php shell.php \\Routes` in terminal to produce output with registered routes. This is a sample output:
 
 ```php
 	               indexAgentsPath 	 ANY        /agents/index                            agents#index
@@ -140,7 +140,7 @@ This tool can display routes per controller. Used with `-c` parameter - `php she
 
 ## Generating the UriHelper functions
 
-Route tool can generate `UriHelper` functions too. Used with `-g`, parameter create or overwrite file `application/helper/GeneratedUriHelper.php` which should be included in `UriHelper.php` in the same location. To generate use `php shell.php \\Routes -g`. E.g.:
+Route tool can generate `UriHelper` functions too. Used with `-g`, parameter creates or overwrites file `application/helper/GeneratedUriHelper.php` which should be included in `UriHelper.php` in the same location. To generate this file use `php shell.php \\Routes -g`. E.g.:
 
 Route: 
 
@@ -159,7 +159,6 @@ Can be used in application:
 ```php
 $agentsUrl = myNamePath();
 ```
-
 
 
 

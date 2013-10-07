@@ -1,5 +1,5 @@
 ## all
-This method allow you call predicate at all of array elements, all must return `true` value.
+Returns true if every element in array satisfies the predicate.
 
 **Parameters:** `array $elements`, `$predicate`
 
@@ -14,7 +14,7 @@ $all = Arrays::all($array, function ($element) {
 **Return:** `true`
 
 ## toMap
-This method create associative array using key and value functions on array elements.
+This method creates associative array using key and value functions on array elements.
 
 **Parameters:** `array $elements`, `$keyFunction`, `$valueFunction = null`
 
@@ -40,7 +40,7 @@ Array
 ## flatten
 
 ## findKeyByValue
-This method search key in array using value as search parameter.
+This method returns a key for the given value.
 
 **Parameters:** `array $array`, `$value`
 
@@ -58,7 +58,7 @@ $key = Arrays::findKeyByValue($array, 0);
 **Return:** `k3`
 
 ## any
-This method check predicate on all element in array, at least one of element must return `true`.
+Returns true if at least one element in the array satisfies the predicate.
 
 **Parameters:** `array $elements`, `$predicate`
 
@@ -73,7 +73,7 @@ $any = Arrays::any($array, function ($element) {
 **Return:** `true`
 
 ## first
-This method return first array value.
+This method return the first value in the given array .
 
 **Parameters:** `array $elements`
 

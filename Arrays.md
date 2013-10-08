@@ -357,8 +357,7 @@ Array
 ```
 
 ## filter
-This method filters array using function, if function returns `true` the value is returned into array.
-
+This method filters array using function. Result contains all elements for which function  returns `true`
 **Parameters:** `$elements`, `$function`
 
 **Example:**

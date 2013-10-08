@@ -330,20 +330,57 @@ Array
 ```
 
 ## filter
+This method filters array using function, if function returns `true` the value is returned into array.
+
+**Parameters:** `$elements`, `$function`
+
+**Example:**
+```php
+$array = array(1, 2, 3, 4);
+$result = Arrays::filter($array, function ($value) {
+	return $value > 2;
+});
+```
+
+**Result:**
+```
+Array
+(
+    [2] => 3
+    [3] => 4
+)
+```
 
 ## toArray
-**Parameters:**
+Make array from element. If is an array return himself.
+
+**Parameters:** `$element`
 
 **Example:**
+```php
+$result = Arrays::toArray('test');
+```
 
 **Result:**
+```
+Array
+(
+    [0] => test
+)
+```
 
 ## randElement
-**Parameters:**
+Returns random element from an array.
+
+**Parameters:** `array $elements`
 
 **Example:**
+```php
+$array = array('john', 'city', 'small');
+$rand = Arrays::randElement($array);
+```
 
-**Result:**
+**Result:** __rand element from array__
 
 ## combine
 **Parameters:**

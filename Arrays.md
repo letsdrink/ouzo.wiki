@@ -38,6 +38,11 @@ Array
 ```
 
 ## flatten
+**Parameters:**
+
+**Example:**
+
+**Result:**
 
 ## findKeyByValue
 This method returns a key for the given value.
@@ -171,17 +176,52 @@ Array
 ```
 
 ## groupBy
+**Parameters:** `array $elements`, `$keyFunction`, `$orderField = null`
+
+**Example:**
+
+**Result:**
 
 ## orderBy
+**Parameters:**
+
+**Example:**
+
+**Result:**
 
 ## mapKeys
+**Parameters:**
+
+**Example:**
+
+**Result:**
 
 ## map
+**Parameters:**
+
+**Example:**
+
+**Result:**
 
 ## filter
 
 ## toArray
+**Parameters:**
+
+**Example:**
+
+**Result:**
 
 ## randElement
+**Parameters:**
+
+**Example:**
+
+**Result:**
 
 ## combine
+**Parameters:**
+
+**Example:**
+
+**Result:**

@@ -38,7 +38,7 @@ Array
 ```
 
 ## flatten
-This method returns new array that is a one-dimensional flattening.
+Returns a new array that is a one-dimensional flattening of the given array.
 
 **Parameters:** `array $elements`
 

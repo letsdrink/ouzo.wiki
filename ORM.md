@@ -43,3 +43,6 @@ _Model_ constructor accepts the following parameters:
 ## Join
 ## With
 ## Count
+## Limit
+## Offset
+## Order

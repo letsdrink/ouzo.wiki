@@ -38,11 +38,17 @@ $withoutPrefix = Strings::removePrefix($string, 'prefix');
 **Result:** `Rest`
 
 ## removePrefixes
-**Parameters:**
+Removes prefixes defined in array from string.
+
+**Parameters:** `$string`, `array $prefixes`
 
 **Example:**
+```php
+$string = 'prefixRest';
+$withoutPrefix = Strings::removePrefixes($string, array('pre', 'fix'));
+```
 
-**Result:**
+**Result:** `Rest`
 
 ## startsWith
 Method checks is string started from `$prefix`.

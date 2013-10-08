@@ -176,11 +176,60 @@ Array
 ```
 
 ## groupBy
+Group elements in array using function to grouping elements. If set `$orderField` grouped elements will be also sorted.
+
 **Parameters:** `array $elements`, `$keyFunction`, `$orderField = null`
 
 **Example:**
+```php
+$obj1 = new stdClass();
+$obj1->name = 'a';
+$obj1->description = '1';
+
+$obj2 = new stdClass();
+$obj2->name = 'b';
+$obj2->description = '2';
+
+$obj3 = new stdClass();
+$obj3->name = 'b';
+$obj3->description = '3';
+
+$array = array($obj1, $obj2, $obj3);
+$grouped = Arrays::groupBy($array, Functions::extractField('name'));
+```
 
 **Result:**
+```
+Array
+(
+    [a] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [name] => a
+                    [description] => 1
+                )
+
+        )
+
+    [b] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [name] => b
+                    [description] => 2
+                )
+
+            [1] => stdClass Object
+                (
+                    [name] => b
+                    [description] => 3
+                )
+
+        )
+
+)
+```
 
 ## orderBy
 **Parameters:**

@@ -14,14 +14,14 @@ class Category extends Model
 }
 ```
 _Model_ constructor accepts the following parameters:
-* **'table'** - defaults to pluralized class name. E.g. customer_orders for CustomerOrder
-* **'primaryKey'** - defaults to 'id'
-* **'sequence'** - defaults to 'table_primaryKey_seq'
-* **'hasMany'** specification of a has-many relation e.g. array('name' => array('class' => 'Class', 'foreignKey' => 'foreignKey'))
-* **'hasOne'** specification of a has-one relation e.g. array('name' => array('class' => 'Class', 'foreignKey' => 'foreignKey'))
-* **'belongsTo'** specification of a belongs-to relation e.g. array('name' => array('class' => 'Class', 'foreignKey' => 'foreignKey'))
+* **'table'** - defaults to pluralized class name. E.g. customer_orders for `CustomerOrder`
+* **'primaryKey'** - defaults to `id`
+* **'sequence'** - defaults to `table_primaryKey_seq`
+* **'hasMany'** specification of a has-many relation e.g. `array('name' => array('class' => 'Class', 'foreignKey' => 'foreignKey'))`
+* **'hasOne'** specification of a has-one relation e.g. `array('name' => array('class' => 'Class', 'foreignKey' => 'foreignKey'))`
+* **'belongsTo'** specification of a belongs-to relation e.g. `array('name' => array('class' => 'Class', 'foreignKey' => 'foreignKey'))`
 * **'fields'** - mapped column names
-* **'attributes'** -  array of column => value
+* **'attributes'** -  array of `column => value`
 
 
 
@@ -30,6 +30,7 @@ _Model_ constructor accepts the following parameters:
 ### Belongs to
 ### Has one
 ### Has many
+### Inline
 
 # Working with model objects
 ## Creating new instances

@@ -397,7 +397,7 @@ Array
 ```
 
 ## randElement
-Returns random element from an array.
+Returns a random element from the given array.
 
 **Parameters:** `array $elements`
 

@@ -1,23 +1,41 @@
 ## underscoreToCamelCase
-**Parameters:**
+Change underscored string to the camel case.
+
+**Parameters:** `$string`
 
 **Example:**
+```php
+$string = 'lannisters_always_pay_their_debts';
+$camelcase = Strings::underscoreToCamelCase($string);
+```
 
-**Result:**
+**Result:** `LannistersAlwaysPayTheirDebts`
 
 ## camelCaseToUnderscore
-**Parameters:**
+Change camel case string to underscored.
+
+**Parameters:** `$string`
 
 **Example:**
+```php
+$string = 'LannistersAlwaysPayTheirDebts';
+$underscored = Strings::camelCaseToUnderscore($string);
+```
 
-**Result:**
+**Result:** `lannisters_always_pay_their_debts'
 
 ## removePrefix
-**Parameters:**
+If found prefix in string remove it.
+
+**Parameters:** `$string`, `$prefix`
 
 **Example:**
+```php
+$string = 'prefixRest';
+$withoutPrefix = Strings::removePrefix($string, 'prefix');
+```
 
-**Result:**
+**Result:** `Rest`
 
 ## removePrefixes
 **Parameters:**
@@ -27,18 +45,30 @@
 **Result:**
 
 ## startsWith
-**Parameters:**
+Method checks is string started from `$prefix`.
+
+**Parameters:** `$string`, `$prefix`
 
 **Example:**
+```php
+$string = 'prefixRest';
+$result = Strings::startsWith($string, 'prefix');
+```
 
-**Result:**
+**Result:** `true`
 
 ## endsWith
-**Parameters:**
+Method checks is string ended with `$suffix`.
+
+**Parameters:** `$string`, `$suffix`
 
 **Example:**
+```php
+$string = 'StringSuffix';
+$result = Strings::endsWith($string, 'Suffix');
+```
 
-**Result:**
+**Result:** `String`
 
 ## equalsIgnoreCase
 **Parameters:**

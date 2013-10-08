@@ -1,5 +1,5 @@
 ## underscoreToCamelCase
-Change underscored string to the camel case.
+Changes underscored string to the camel case.
 
 **Parameters:** `$string`
 
@@ -12,7 +12,7 @@ $camelcase = Strings::underscoreToCamelCase($string);
 **Result:** `LannistersAlwaysPayTheirDebts`
 
 ## camelCaseToUnderscore
-Change camel case string to underscored.
+Changes camel case string to underscored.
 
 **Parameters:** `$string`
 

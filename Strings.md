@@ -2,9 +2,6 @@
 **Parameters:**
 
 **Example:**
-```php
-
-```
 
 **Result:**
 
@@ -12,8 +9,6 @@
 **Parameters:**
 
 **Example:**
-```php
-```
 
 **Result:**
 
@@ -21,8 +16,6 @@
 **Parameters:**
 
 **Example:**
-```php
-```
 
 **Result:**
 
@@ -30,8 +23,6 @@
 **Parameters:**
 
 **Example:**
-```php
-```
 
 **Result:**
 
@@ -39,8 +30,6 @@
 **Parameters:**
 
 **Example:**
-```php
-```
 
 **Result:**
 
@@ -48,8 +37,6 @@
 **Parameters:**
 
 **Example:**
-```php
-```
 
 **Result:**
 
@@ -57,8 +44,6 @@
 **Parameters:**
 
 **Example:**
-```php
-```
 
 **Result:**
 
@@ -66,8 +51,6 @@
 **Parameters:**
 
 **Example:**
-```php
-```
 
 **Result:**
 
@@ -75,8 +58,6 @@
 **Parameters:**
 
 **Example:**
-```php
-```
 
 **Result:**
 
@@ -84,8 +65,6 @@
 **Parameters:**
 
 **Example:**
-```php
-```
 
 **Result:**
 
@@ -93,7 +72,5 @@
 **Parameters:**
 
 **Example:**
-```php
-```
 
 **Result:**

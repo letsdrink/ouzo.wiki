@@ -22,7 +22,7 @@ $string = 'LannistersAlwaysPayTheirDebts';
 $underscored = Strings::camelCaseToUnderscore($string);
 ```
 
-**Result:** `lannisters_always_pay_their_debts'
+**Result:** `lannisters_always_pay_their_debts`
 
 ## removePrefix
 If found prefix in string remove it.
@@ -71,36 +71,65 @@ $result = Strings::endsWith($string, 'Suffix');
 **Result:** `String`
 
 ## equalsIgnoreCase
-**Parameters:**
+Determines whether two strings contains the same data, ignoring the case of the letters in the strings.
+
+**Parameters:** `$string1`, `$string2`
 
 **Example:**
+```php
+$equal = Strings::equalsIgnoreCase('ABC123', 'abc123')
+```
 
-**Result:**
+**Result:** `true`
 
 ## remove
-**Parameters:**
+Remove all occurrences of a substring from string.
+
+**Parameters:** `$string`, `$stringToRemove`
 
 **Example:**
+```php
+$string = 'winter is coming???!!!';
+$result = Strings::remove($string, '???');
+```
 
-**Result:**
+**Result:** `winter is coming!!!`
 
 ## appendSuffix
-**Parameters:**
+Add suffix to the string.
+
+**Parameters:** `$string`, `$suffix = ''`
 
 **Example:**
+```php
+$string = 'Daenerys';
+$stringWithSuffix = Strings::appendSuffix($string, ' Targaryen');
+```
 
-**Result:**
+**Result:** `Daenerys Targaryen`
 
 ## tableize
-**Parameters:**
+Converts a word into the format for an Ouzo table name. Converts 'ModelName' to 'model_names'.
+
+**Parameters:** `$class`
 
 **Example:**
+```php
+$class = "BigFoot";
+$table = Strings::tableize($class);
+```
 
-**Result:**
+**Result:** `BigFeet`
 
 ## escapeNewLines
-**Parameters:**
+Change new lines to `<br>` and convert special characters to HTML entities.
+
+**Parameters:** `$string`
 
 **Example:**
+```php
+$string = "My name is <strong>Reek</strong> \nit rhymes with leek";
+$escaped = Strings::escapeNewLines($string);
+```
 
-**Result:**
+**Result:** `My name is &lt;strong&gt;Reek&lt;/strong&gt; <br />\nit rhymes with leek`

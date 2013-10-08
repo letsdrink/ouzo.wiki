@@ -280,7 +280,7 @@ Array
 ```
 
 ## mapKeys
-This method mappings keys to new value using the predicate.
+This method mappings keys to the new key value using the predicate.
 
 **Parameters:** `array $elements`, `$function`
 
@@ -307,11 +307,27 @@ Array
 ```
 
 ## map
-**Parameters:**
+This method mappings values to the new value using the predicate.
+
+**Parameters:** `array $elements`, `$function`
 
 **Example:**
+```php
+$array = array('k1', 'k2', 'k3');
+$result = Arrays::map($array, function ($value) {
+	return 'new_' . $value;
+});
+```
 
 **Result:**
+```
+Array
+(
+    [0] => new_k1
+    [1] => new_k2
+    [2] => new_k3
+)
+```
 
 ## filter
 

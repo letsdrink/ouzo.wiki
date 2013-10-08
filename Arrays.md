@@ -380,11 +380,26 @@ $array = array('john', 'city', 'small');
 $rand = Arrays::randElement($array);
 ```
 
-**Result:** __rand element from array__
+**Result:** _rand element from array_
 
 ## combine
-**Parameters:**
+Returns an array using `$keys` as array keys and `$values` as array values.
+
+**Parameters:** `array $keys`, `array $values`
 
 **Example:**
+```php
+$keys = array('id', 'name', 'surname');
+$values = array(1, 'john', 'smith');
+$combined = Arrays::combine($keys, $values);
+```
 
 **Result:**
+```
+Array
+(
+    [id] => 1
+    [name] => john
+    [surname] => smith
+)
+```

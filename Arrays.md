@@ -131,7 +131,7 @@ $last = Arrays::last($array);
 **Result:** `c`
 
 ## firstOrNull
-This method should returns first value if found otherwise `null`.
+This method returns the first value or `null` if array is empty.
 
 **Parameters:** `array $elements`
 
@@ -144,7 +144,7 @@ $return = Arrays::firstOrNull($array);
 **Result:** `null`
 
 ## getValue
-Returns value if found array element, otherwise return default value.
+Returns the element for the given key or a default value otherwise.
 
 **Parameters:** `array $elements`, `$key`, `$default = null`
 
@@ -165,8 +165,7 @@ $value = Arrays::getValue($array, 'surname', '--not found--');
 **Result:** `--not found--`
 
 ## filterByAllowedKeys
-This method filters array using keys to comparison. 
-
+Returns an array containing only the given keys. 
 **Example:**
 ```php
 $array = array('a' => 1, 'b' => 2, 'c' => 3);
@@ -183,7 +182,7 @@ Array
 ```
 
 ## filterByKeys
-Filters array by keys using the predicate with filter condition.
+Filters array by keys using the predicate.
 
 **Example:**
 ```php
@@ -307,7 +306,10 @@ Array
 ```
 
 ## mapKeys
-This method mappings keys to the new key value using the predicate.
+This method maps array keys using the function.
+
+Invokes the function for each key in the array. 
+Creates a new array containing the keys returned by the function.
 
 **Parameters:** `array $elements`, `$function`
 
@@ -334,7 +336,10 @@ Array
 ```
 
 ## map
-This method mappings values to the new value using the predicate.
+This method maps array values using the function.
+
+Invokes the function for each value in the array. 
+Creates a new array containing the values returned by the function.
 
 **Parameters:** `array $elements`, `$function`
 
@@ -378,7 +383,7 @@ Array
 ```
 
 ## toArray
-Make array from element. If is an array return himself.
+Make array from element. Returns the given argument if it's already an array.
 
 **Parameters:** `$element`
 

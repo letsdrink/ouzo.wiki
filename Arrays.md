@@ -86,6 +86,17 @@ $first = Arrays::first($array);
 **Result:** `one`
 
 ## last
+This method returns the last value in the given array.
+
+**Parameters:** `array $elements`
+
+**Example:**
+```php
+$array = array('a', 'b', 'c');
+$last = Arrays::last($array);
+```
+
+**Result:** `c`
 
 ## firstOrNull
 

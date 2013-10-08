@@ -42,7 +42,7 @@ Array
 ## findKeyByValue
 This method returns a key for the given value.
 
-**Parameters:** `array $array`, `$value`
+**Parameters:** `array $elements`, `$value`
 
 **Example:**
 ```php
@@ -112,6 +112,25 @@ $return = Arrays::firstOrNull($array);
 **Result:** `null`
 
 ## getValue
+Returns value if found array element, otherwise return default value.
+
+**Parameters:** `array $elements`, `$key`, `$default = null`
+
+**Example:**
+```php
+$array = array('id' => 1, 'name' => 'john');
+$value = Arrays::getValue($array, 'name');
+```
+
+**Result:** `john`
+
+**Example:**
+```php
+$array = array('id' => 1, 'name' => 'john');
+$value = Arrays::getValue($array, 'surname', '--not found--');
+```
+
+**Result:** `--not found--`
 
 ## filterByAllowedKeys
 

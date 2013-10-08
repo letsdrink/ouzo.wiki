@@ -38,11 +38,38 @@ Array
 ```
 
 ## flatten
-**Parameters:**
+This method returns new array that is a one-dimensional flattening.
+
+**Parameters:** `array $elements`
 
 **Example:**
+```php
+$array = array(
+	'names' => array(
+		'john',
+		'peter',
+		'bill'
+	),
+	'products' => array(
+		'cheese',
+		array('milk', 'brie')
+	)
+);
+$flatten = Arrays::flatten($array);
+```
 
 **Result:**
+```
+Array
+(
+    [0] => john
+    [1] => peter
+    [2] => bill
+    [3] => cheese
+    [4] => milk
+    [5] => brie
+)
+```
 
 ## findKeyByValue
 This method returns a key for the given value.

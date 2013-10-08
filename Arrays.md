@@ -434,3 +434,16 @@ Array
     [surname] => smith
 )
 ```
+
+## keyExists
+Checks is key exists in an array.
+
+**Parameters:** `array $elements`, `$key`
+
+**Example:**
+```php
+$array = array('id' => 1, 'name' => 'john');
+$return = Arrays::keyExists($array, 'name');
+```
+
+**Result:** `true`

@@ -410,7 +410,7 @@ $rand = Arrays::randElement($array);
 **Result:** _rand element from array_
 
 ## combine
-Returns an array using `$keys` as array keys and `$values` as array values.
+Returns a new array with `$keys` as array keys and `$values` as array values.
 
 **Parameters:** `array $keys`, `array $values`
 

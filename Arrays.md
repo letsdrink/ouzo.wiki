@@ -133,8 +133,42 @@ $value = Arrays::getValue($array, 'surname', '--not found--');
 **Result:** `--not found--`
 
 ## filterByAllowedKeys
+This method filters array using keys to comparison. 
+
+**Example:**
+```php
+$array = array('a' => 1, 'b' => 2, 'c' => 3);
+$filtered = Arrays::filterByAllowedKeys($array, array('a', 'b'));
+```
+
+**Result:** 
+```
+Array
+(
+    [a] => 1
+    [b] => 2
+)
+```
 
 ## filterByKeys
+Filters array by keys using the predicate with filter condition.
+
+**Example:**
+```php
+$array = array('a1' => 1, 'a2' => 2, 'c' => 3);
+$filtered = Arrays::filterByKeys($array, function ($elem) {
+	return $elem[0] == 'a';
+});
+```
+
+**Result:** 
+```
+Array
+(
+    [a1] => 1
+    [b2] => 2
+)
+```
 
 ## groupBy
 

@@ -25,7 +25,7 @@ $underscored = Strings::camelCaseToUnderscore($string);
 **Result:** `lannisters_always_pay_their_debts`
 
 ## removePrefix
-If found prefix in string remove it.
+Returns a new string without the given prefix.
 
 **Parameters:** `$string`, `$prefix`
 
@@ -51,7 +51,7 @@ $withoutPrefix = Strings::removePrefixes($string, array('pre', 'fix'));
 **Result:** `Rest`
 
 ## startsWith
-Method checks is string started from `$prefix`.
+Method checks if string starts with `$prefix`.
 
 **Parameters:** `$string`, `$prefix`
 
@@ -64,7 +64,7 @@ $result = Strings::startsWith($string, 'prefix');
 **Result:** `true`
 
 ## endsWith
-Method checks is string ended with `$suffix`.
+Method checks if string ends with `$suffix`.
 
 **Parameters:** `$string`, `$suffix`
 
@@ -77,7 +77,7 @@ $result = Strings::endsWith($string, 'Suffix');
 **Result:** `String`
 
 ## equalsIgnoreCase
-Determines whether two strings contains the same data, ignoring the case of the letters in the strings.
+Determines whether two strings contain the same data, ignoring the case of the letters in the strings.
 
 **Parameters:** `$string1`, `$string2`
 
@@ -89,7 +89,7 @@ $equal = Strings::equalsIgnoreCase('ABC123', 'abc123')
 **Result:** `true`
 
 ## remove
-Remove all occurrences of a substring from string.
+Removes all occurrences of a substring from string.
 
 **Parameters:** `$string`, `$stringToRemove`
 
@@ -102,7 +102,7 @@ $result = Strings::remove($string, '???');
 **Result:** `winter is coming!!!`
 
 ## appendSuffix
-Add suffix to the string.
+Adds suffix to the string.
 
 **Parameters:** `$string`, `$suffix = ''`
 
@@ -128,7 +128,7 @@ $table = Strings::tableize($class);
 **Result:** `BigFeet`
 
 ## escapeNewLines
-Change new lines to `<br>` and convert special characters to HTML entities.
+Changes new lines to `<br>` and converts special characters to HTML entities.
 
 **Parameters:** `$string`
 

@@ -99,6 +99,17 @@ $last = Arrays::last($array);
 **Result:** `c`
 
 ## firstOrNull
+This method should returns first value if found otherwise `null`.
+
+**Parameters:** `array $elements`
+
+**Example:**
+```php
+$array = array();
+$return = Arrays::firstOrNull($array);
+```
+
+**Result:** `null`
 
 ## getValue
 

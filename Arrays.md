@@ -232,18 +232,79 @@ Array
 ```
 
 ## orderBy
-**Parameters:**
+This method sorts elements in array using order field.
+
+**Parameters:** `array $elements`, `$orderField`
 
 **Example:**
+```php
+$obj1 = new stdClass();
+$obj1->name = 'a';
+$obj1->description = '1';
+
+$obj2 = new stdClass();
+$obj2->name = 'c';
+$obj2->description = '2';
+
+$obj3 = new stdClass();
+$obj3->name = 'b';
+$obj3->description = '3';
+
+$array = array($obj1, $obj2, $obj3);
+$sorted = Arrays::orderBy($array, 'name');
+```
 
 **Result:**
+```
+Array
+(
+    [0] => stdClass Object
+        (
+            [name] => a
+            [description] => 1
+        )
+
+    [1] => stdClass Object
+        (
+            [name] => b
+            [description] => 3
+        )
+
+    [2] => stdClass Object
+        (
+            [name] => c
+            [description] => 2
+        )
+
+)
+```
 
 ## mapKeys
-**Parameters:**
+This method mappings keys to new value using the predicate.
+
+**Parameters:** `array $elements`, `$function`
 
 **Example:**
+```php
+$array = array(
+	'k1' => 'v1',
+	'k2' => 'v2',
+	'k3' => 'v3',
+);
+$arrayWithNewKeys = Arrays::mapKeys($array, function ($key) {
+	return 'new_' . $key;
+});
+```
 
 **Result:**
+```
+Array
+(
+    [new_k1] => v1
+    [new_k2] => v2
+    [new_k3] => v3
+)
+```
 
 ## map
 **Parameters:**

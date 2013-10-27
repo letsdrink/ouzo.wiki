@@ -134,7 +134,7 @@ Usually used with `limit` method, it sets offset (integer) from which records wi
 User::where()->offset(5)->fetch();
 ```
  Query:
-```
+```sql
 SELECT users.* FROM users OFFSET ? Params: [5]
 ```
 Combined with `limit`:

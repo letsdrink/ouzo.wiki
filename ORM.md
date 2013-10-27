@@ -120,5 +120,29 @@ Query:
 SELECT count(*) FROM users WHERE login = ? Params: ["ouzo"]
 '''
 ## Limit
+In order to limit number of records to retrieve use `limit` method with integer argument:
+```php
+User::where()->limit(10)->fetch();
+```
+It returns first 10 records:
+```sql
+SELECT users.* FROM users LIMIT ? Params: [10]
+```
 ## Offset
+Usually used with `limit` method, it sets offset (integer) from which records will be retrieved:
+```php
+User::where()->offset(5)->fetch();
+```
+ Query:
+```
+SELECT users.* FROM users OFFSET ? Params: [5]
+```
+Combined with `limit`:
+```php
+User::where()->limit(10)->offset(5)->fetch();
+```
+Query:
+```sql
+SELECT users.* FROM users LIMIT ? OFFSET ? Params: [10, 5]
+```
 ## Order

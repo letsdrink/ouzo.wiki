@@ -146,3 +146,30 @@ Query:
 SELECT users.* FROM users LIMIT ? OFFSET ? Params: [10, 5]
 ```
 ## Order
+### Order by one column
+To sort the result:
+```php
+User::where()->order('login')->fetch();
+```
+Query:
+```sql
+SELECT users.* FROM users ORDER BY login
+```
+### Order by multiple columns
+If array is given as an argument the method sorts by multiple columns:
+```php
+User::where()->order(array('login', 'id'))->fetch();
+```
+Query:
+```sql
+SELECT users.* FROM users ORDER BY login, id
+```
+### Sort direction
+Ascending or descending:
+```php
+User::where()->order(array('login asc', 'id desc'))->fetch();
+```
+Query:
+```sql
+SELECT users.* FROM users ORDER BY login asc, id desc
+```

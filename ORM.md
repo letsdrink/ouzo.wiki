@@ -101,6 +101,24 @@ User:all();
 ## Join
 ## With
 ## Count
+### Count all records
+Counting all records of given type:
+```php
+User::count()
+```
+As a result integer with size is returned. Query:
+```sql
+SELECT count(*) FROM users
+```
+### Count with where
+Count method accepts same arguments as where e.g.
+```php
+User::count(array('login' => 'ouzo'));
+```
+Query:
+'''sql
+SELECT count(*) FROM users WHERE login = ? Params: ["ouzo"]
+'''
 ## Limit
 ## Offset
 ## Order

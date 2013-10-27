@@ -99,6 +99,45 @@ Or shortened equivalent:
 User:all();
 ```
 ## Join
+### Relation definition
+As a first step relations have to be defined inside a Model class. Let's say there is User, which has one Product. User definition needs `hasOne` relation:
+```php
+class User extends Model
+{
+    function __construct($attributes = array())
+    {
+        parent::__construct(array(
+            'attributes' => $attributes,
+            'hasOne' => array('product' => array('class' => 'Product', 'foreignKey' => 'user_id')),
+            'fields' => array('login', 'password')));
+    }
+}
+```
+The relation name is `product`, it uses `Product` class and is mapped by user_id column in the database.
+### Single join
+Now `join` can be used to retrieve User together with Product:
+```php
+User::join('product')->fetch();
+```
+Query:
+```sql
+SELECT users.*, products.* FROM users LEFT JOIN products ON products.user_id = users.id
+```
+Product can be referred from User object:
+```php
+$user = User::join('product')->fetch();
+echo $user->product->name;
+```
+
+Join can be combined with other parts of query builder (where, limit, offset, order etc.) e.g.
+```php
+User::join('product')->where(array('products.name' => 'app'))->fetch();
+```
+Query:
+```sql
+SELECT users.*, products.* FROM users LEFT JOIN products ON products.user_id = users.id WHERE products.name = ? Params: ["app"]
+```
+### Multiple joins / join chaining
 ## With
 ## Count
 ### Count all records

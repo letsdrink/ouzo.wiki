@@ -40,6 +40,17 @@ _Model_ constructor accepts the following parameters:
 
 # Query builder
 ## Where
+
+Simplest way to filter records is to use where clause on Model class e.g.
+```
+User::where(array('login' => 'ouzo'))->fetch();
+```
+
+In the above example we are searching for a user, who has login set to ouzo. You can check the log files (or use Stats class in debug mode) to verify that the database query is correct:
+```
+SELECT users.* FROM users WHERE login = ? Params: ["ouzo"]
+```
+
 ## Join
 ## With
 ## Count

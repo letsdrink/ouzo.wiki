@@ -69,7 +69,9 @@ User::where('login = ? AND password = ?', array('ouzo', 'abc'))->fetch();
 ### Parameters chaining
 Where clauses can be chained e.g.
 ```php
-User::where(array('login' => 'ouzo'))->where(array('pass' => 'abc'))->fetch();
+User::where(array('login' => 'ouzo'))
+    ->where(array('password' => 'abc'))
+    ->fetch();
 ```
 SQL query will be exactly the same as in the previous example.
 

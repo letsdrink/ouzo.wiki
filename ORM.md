@@ -40,7 +40,7 @@ _Model_ constructor accepts the following parameters:
 
 # Query builder
 ## Where
-### One parameter
+### Single parameter
 Simplest way to filter records is to use where clause on Model class e.g.
 ```php
 User::where(array('login' => 'ouzo'))->fetch();
@@ -74,7 +74,16 @@ User::where(array('login' => 'ouzo'))
     ->fetch();
 ```
 SQL query will be exactly the same as in the previous example.
-
+### Multiple values
+If you want to search for any of values equal to given parameter:
+```php
+User::where(array('login' => array('ouzo', 'admin')))->fetch();
+```
+It results in:
+```sql
+SELECT users.* FROM users WHERE login IN (?, ?) Params: ["ouzo", "admin"]
+```
+It is not possible to use alternative syntax for this type of query.
 ## Join
 ## With
 ## Count

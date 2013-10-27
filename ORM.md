@@ -84,6 +84,11 @@ It results in:
 SELECT users.* FROM users WHERE login IN (?, ?) Params: ["ouzo", "admin"]
 ```
 It is not possible to use alternative syntax for this type of query.
+
+Please, remember that if you want to retrieve more than one record you need to use fetchAll instead of fetch:
+```php
+User::where(array('login' => array('ouzo', 'admin')))->fetchAll();
+```
 ## Join
 ## With
 ## Count

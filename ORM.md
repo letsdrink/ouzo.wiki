@@ -108,7 +108,9 @@ class User extends Model
     {
         parent::__construct(array(
             'attributes' => $attributes,
-            'hasOne' => array('product' => array('class' => 'Product', 'foreignKey' => 'user_id')),
+            'hasOne' => array('product' => array(
+                                      'class' => 'Product', 
+                                      'foreignKey' => 'user_id')),
             'fields' => array('login', 'password')));
     }
 }

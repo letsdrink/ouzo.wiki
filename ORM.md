@@ -1,7 +1,7 @@
 # Model definition
 
 This code will map _Category_ class to a _categories_ table with _id_ as a primary key and one column _name_.
-```
+```php
 class Category extends Model
 {
     public function __construct($attributes = array())
@@ -40,16 +40,38 @@ _Model_ constructor accepts the following parameters:
 
 # Query builder
 ## Where
-
+### One parameter
 Simplest way to filter records is to use where clause on Model class e.g.
-```
+```php
 User::where(array('login' => 'ouzo'))->fetch();
 ```
-
 In the above example we are searching for a user, who has login set to ouzo. You can check the log files (or use Stats class in debug mode) to verify that the database query is correct:
-```
+```sql
 SELECT users.* FROM users WHERE login = ? Params: ["ouzo"]
 ```
+Alternative syntax:
+```php
+User::where('login = ?', 'ouzo')->fetch();
+```
+### Multiple parameters
+You can specify more than one parameter e.g.
+```php
+User::where(array('login' => 'ouzo', 'password' => 'abc'))->fetch();
+```
+Which leads to:
+```sql
+SELECT users.* FROM users WHERE (login = ? AND password = ?) Params: ["ouzo", "abc"]
+```
+Alternative syntax:
+```php
+User::where('login = ? AND password = ?', array('ouzo', 'abc'))->fetch();
+```
+### Parameters chaining
+Where clauses can be chained e.g.
+```php
+User::where(array('login' => 'ouzo'))->where(array('pass' => 'abc'))->fetch();
+```
+SQL query will be exactly the same as in the previous example.
 
 ## Join
 ## With

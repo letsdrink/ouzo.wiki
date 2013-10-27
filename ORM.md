@@ -116,9 +116,9 @@ Count method accepts same arguments as where e.g.
 User::count(array('login' => 'ouzo'));
 ```
 Query:
-'''sql
+```sql
 SELECT count(*) FROM users WHERE login = ? Params: ["ouzo"]
-'''
+```
 ## Limit
 In order to limit number of records to retrieve use `limit` method with integer argument:
 ```php

@@ -89,6 +89,15 @@ Please, remember that if you want to retrieve more than one record you need to u
 ```php
 User::where(array('login' => array('ouzo', 'admin')))->fetchAll();
 ```
+### Retrieve all records
+All records of given type can be fetched by using empty where clause:
+```php
+User::where()->fetchAll();
+```
+Or shortened equivalent:
+```php
+User:all();
+```
 ## Join
 ## With
 ## Count

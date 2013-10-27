@@ -140,6 +140,8 @@ Query:
 SELECT users.*, products.* FROM users LEFT JOIN products ON products.user_id = users.id WHERE products.name = ? Params: ["app"]
 ```
 ### Multiple joins / join chaining
+### Nested joins
+### Join with null references
 ## With
 ## Count
 ### Count all records

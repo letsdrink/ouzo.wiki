@@ -218,6 +218,8 @@ SELECT users.* FROM users ORDER BY login asc, id desc
 ```
 
 ## Update
+Updates specific columns in records matching given criteria.
+
 ```php
 $affectedRows = User::where(array('name' => 'bob'))->update(array('name' => 'eric'));
 ```

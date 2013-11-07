@@ -216,3 +216,14 @@ Query:
 ```sql
 SELECT users.* FROM users ORDER BY login asc, id desc
 ```
+
+## Update
+```php
+$affectedRows = User::where(array('name' => 'bob'))->update(array('name' => 'eric'));
+```
+
+Query:
+```sql
+UPDATE users set name = ? WHERE name = ? Params: ['eric', 'bob']
+```
+        

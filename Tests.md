@@ -40,6 +40,14 @@ class UsersControllerTest extends ControllerTestCase
 
 
 ### Assertions
+assertRedirectsTo
+assertRenders
+
+assertAssignsModel
+assertAssignsValue
+
+assertRendersContent
+assertRenderedContentContains
 
 ## Array assertions
 

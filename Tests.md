@@ -53,18 +53,17 @@ class UsersControllerTest extends ControllerTestCase
 Fluent array assertion to simplify your tests.
 
 Sample usage:
-```
+```php
 $animals = array('cat', 'dog', 'pig');
 Assert::thatArray($animals)->hasSize(3)->contains('cat');
 Assert::thatArray($animals)->containsOnly('pig', 'dog', 'cat');
 Assert::thatArray($animals)->containsExactly('cat', 'dog', 'pig');
-Assert::thatArray(array('id' => 123, 'name' => 'john'))->containsKeyAndValue(array('id' => 123));
 ```
 
 Array assertions can also be used to examine array of objects.
 Using onProperty:
 
-```
+```php
 $object1 = new stdClass();
 $object1->prop = 1;
 
@@ -76,7 +75,7 @@ Assert::thatArray($array)->onProperty('prop'))->contains(1, 2);
 ```
 
 Using onMethod:
-```
+```php
 Assert::thatArray($users)->onMethod('getAge'))->contains(35, 24);
 ```
 

@@ -142,7 +142,7 @@ Argument matchers:
 Mock::verify($mock)->method(1, Mock::any(), "foo");
 ```
 
-* Mock::anyArgList() - matches any possible arguments. It means that any calls to a given method will be matched.
+* Mock::anyArgList() - matches any possible arguments. It means that all calls to a given method will be matched.
 
 ```php
 Mock::verify($mock)->method(Mock::anyArgList());

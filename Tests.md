@@ -80,7 +80,7 @@ Assert::thatArray($users)->onMethod('getAge'))->contains(35, 24);
 ```
 
 ## Mocking
-Ouzo provides a mockito like mocking library.
+Ouzo provides a mockito like mocking library that allows you to write tests in BDD or AAA (arrange act assert) fashion.
 
 You can stub method calls:
 
@@ -96,9 +96,14 @@ $this->assertEquals("result", $result);
 And then verify interactions:
 
 ```php
+//given
 $mock = Mock::mock();
 
+//when
 $mock->method("arg");
 
+//then
 Mock::verify($mock)->method("arg");
 ```
+
+Unlike other PHP mocking libraries you can verify interactions ex post facto which is more natural and fits BDD or AAA style.

@@ -128,6 +128,14 @@ Mock::verify($mock)->method("arg");
 
 Unlike other PHP mocking libraries you can verify interactions ex post facto which is more natural and fits BDD or AAA style.
 
+
+You can stub a method to throw an exception;
+
+```php
+Mock::when($mock)->method()->thenThrow(new Exception());
+```
+
+
 Verification that a method was not called:
 
 ```php

@@ -79,8 +79,26 @@ Using onMethod:
 Assert::thatArray($users)->onMethod('getAge'))->contains(35, 24);
 ```
 
-
-
-
 ## Mocking
+Ouzo provides a mockito like mocking library.
 
+You can stub method calls:
+
+```php
+$mock = Mock::mock();
+Mock::when($mock)->method(1)->thenReturn('result');
+
+$result = $mock->method(1);
+
+$this->assertEquals("result", $result);
+```
+
+And then verify interactions:
+
+```php
+$mock = Mock::mock();
+
+$mock->method("arg");
+
+Mock::verify($mock)->method("arg");
+```

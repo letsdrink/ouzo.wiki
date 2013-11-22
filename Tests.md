@@ -131,9 +131,9 @@ Unlike other PHP mocking libraries you can verify interactions ex post facto whi
 If you use type hinting and the mock has to be of a type of a Class, you can pass the required type to Mock::mock method.
  
 ```php
-$mock = Mock::mock('Ouzo\Tests\MockTestClass');
+$mock = Mock::mock('Foo');
 
-$this->assertTrue($mock instanceof MockTestClass);
+$this->assertTrue($mock instanceof Foo);
 ```
 
 You can stub a method to throw an exception;

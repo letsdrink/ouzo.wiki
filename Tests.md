@@ -79,6 +79,26 @@ Using onMethod:
 Assert::thatArray($users)->onMethod('getAge'))->contains(35, 24);
 ```
 
+## Exception assertions
+CatchException enables you to write a unit test that checks that an exception is thrown.
+
+```php
+//given
+$foo = new Foo();
+
+//when
+CatchException::when($foo)->method();
+
+//then
+CatchException::assertThat()->isInstanceOf("FooException");
+```
+
+Available assertions:
+* isInstanceOf($exception)
+* isEqualTo($exception)
+* notCaught()
+
+
 ## Mocking
 Ouzo provides a mockito like mocking library that allows you to write tests in BDD or AAA (arrange act assert) fashion.
 
@@ -107,3 +127,23 @@ Mock::verify($mock)->method("arg");
 ```
 
 Unlike other PHP mocking libraries you can verify interactions ex post facto which is more natural and fits BDD or AAA style.
+
+Verification that a method was not called:
+
+```php
+Mock::verify($mock)->neverReceived()->method("arg");
+```
+
+Argument matchers:
+
+* Mock::any() - matches any value for an argument at the given position
+
+```php
+Mock::verify($mock)->method(1, Mock::any(), "foo");
+```
+
+* Mock::anyArgList() - matches any possible arguments. It means that any calls to a given method will be matched.
+
+```php
+Mock::verify($mock)->method(Mock::anyArgList());
+```

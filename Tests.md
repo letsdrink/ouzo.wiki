@@ -3,7 +3,7 @@
 Ouzo comes with Ouzo\Tests\ControllerTestCase class designed to ease controller testing.
 ControllerTestCase allows you to verify that:
 * there's a route for a given url
-* controller's methods work as expected
+* controllers methods work as expected
 * views are rendered without errors
 
 ```

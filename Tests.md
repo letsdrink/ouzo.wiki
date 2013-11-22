@@ -50,6 +50,38 @@ class UsersControllerTest extends ControllerTestCase
 * assertRenderedContentContains
 
 ## Array assertions
+Fluent array assertion to simplify your tests.
+
+Sample usage:
+```
+$animals = array('cat', 'dog', 'pig');
+Assert::thatArray($animals)->hasSize(3)->contains('cat');
+Assert::thatArray($animals)->containsOnly('pig', 'dog', 'cat');
+Assert::thatArray($animals)->containsExactly('cat', 'dog', 'pig');
+Assert::thatArray(array('id' => 123, 'name' => 'john'))->containsKeyAndValue(array('id' => 123));
+```
+
+Array assertions can also be used to examine array of objects.
+Using onProperty:
+
+```
+$object1 = new stdClass();
+$object1->prop = 1;
+
+$object2 = new stdClass();
+$object2->prop = 2;
+
+$array = array($object1, $object2);
+Assert::thatArray($array)->onProperty('prop'))->contains(1, 2);
+```
+
+Using onMethod:
+```
+Assert::thatArray($users)->onMethod('getAge'))->contains(35, 24);
+```
+
+
+
 
 ## Mocking
 

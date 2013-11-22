@@ -40,14 +40,14 @@ class UsersControllerTest extends ControllerTestCase
 
 
 ### Assertions
-assertRedirectsTo
-assertRenders
+* assertRedirectsTo
+* assertRenders
 
-assertAssignsModel
-assertAssignsValue
+* assertAssignsModel
+* assertAssignsValue
 
-assertRendersContent
-assertRenderedContentContains
+* assertRendersContent
+* assertRenderedContentContains
 
 ## Array assertions
 

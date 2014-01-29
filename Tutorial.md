@@ -99,3 +99,6 @@ You pass additional options to override the default mapping.
             'attributes' => $attributes,
             'fields' => array('login', 'password')));
 ```
+
+
+TODO: formHelper

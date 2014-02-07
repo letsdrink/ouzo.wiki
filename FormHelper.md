@@ -92,3 +92,30 @@ selectTag('status', array('bob' => 'Bob', 'fred' => 'Fred'), array('bob'), array
 //</select>
 
 ```
+
+## passwordFieldTag
+Creates a password input tag.
+
+**Parameters:** `$name`, `$value`, `$attributes = array()`
+
+**Example:**
+```php
+passwordFieldTag("name", "value",  array('class' => 'my-class')) 
+//=>
+//<input type="password" value="value" id="name" name="name" class="my-class" />
+
+```
+
+
+## formTag
+Creates a form tag.
+
+**Parameters:** `$url`, `$method`, `$attributes = array()`
+
+**Example:**
+```php
+formTag('url', 'post', array('class' => "my-select"))
+//=>
+//<form class="my-select" action="url" method="POST">    </form>
+
+```

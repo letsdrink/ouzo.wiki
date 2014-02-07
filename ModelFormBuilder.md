@@ -1,17 +1,29 @@
+ModelFormBuilder simplifies implementation of forms for model objects.
+
 ```php
-<?php $form = formFor($this->user); ?>
-        <?php echo $form->start($this->url, $this->method, array('class' => 'form-horizontal')); ?>
+<? $form = formFor($this->user); ?>
+    <?= $form->start(userPath($this->user->id), 'post'); ?>
 
-        <?php echo $form->label('login', array('class' => 'control-label col-lg-2')); ?>
-        <?php echo $form->checkboxField("name",  array('class' => 'my-class')); ?>
-        <?php echo $form->hiddenField("name", array('id' => 'my-id')) ; ?>
-        <?php echo $form->textField('login') ?>
-        <?php echo $form->textArea("name") ; ?>
-        <?php echo $form->passwordField("password") ; ?>
-        <?php echo $form->selectField('person', array('bob' => 'Bob', 'fred' => 'Fred')); ?>
+    <?= $form->label('login'); ?>
+    <?= $form->textField('login'); ?>
 
-<?php echo $form->end(); ?>
+    <?= $form->passwordField('password'); ?>
+
+    <?= $form->checkboxField('cool'); ?>
+    <?= $form->hiddenField('hidden_field'); ?>
+
+    <?= $form->textArea('description'); ?>
+
+    <?= $form->selectField('role', array('admin' => 'Administrator', 'user' => 'User')); ?>
+
+<?= $form->end(); ?>
 ```
+
+In the first line
+```php
+<? $form = formFor($this->user); ?>
+```
+we create a form for *user* object.
 
 
 

@@ -41,10 +41,13 @@ You can click around and test sample user management.
 
 Let's walk through the code and see how it works.
 
+### Routes
 File myproject/config/routes.php contains configuration of routing.
-You can run `php shell.php \\Routes` to see all routs exposed by your app.
+You can run `php shell.php \\Routes` to see all routes exposed by your app.
 
 `Route::get('/', 'users#index');` instructs ouzo that requests to '/' are handled by method **index** in **UsersController**.
+
+### Controller
 ```
 class UsersController extends Controller
 {
@@ -70,6 +73,8 @@ In the next line we render a view. By default view name is derived from controll
 You can render other views by passing a parameter to the render method.
 
 Let's see our model.
+
+### Model
 ```
 class User extends Model
 {
@@ -83,14 +88,13 @@ class User extends Model
     public function validate()
     {
         parent::validate();
-        $this->validateNotBlank($this->login, 'Login cannot be blank');
+        $this->validateNotBlank($this->login, 'Login cannot be blank', 'login');
     }
-
 }
 ```
 User class is mapped to the **users** table, primary key defaults to **id** and sequence to **users_id_seq**.
 Parameters **fields** defines columns that will be exposed as model attributes.
-You pass additional options to override the default mapping.
+You can pass additional options to override the default mapping.
 ```php
         parent::__construct(array(
             'table' => 'other_name'
@@ -99,6 +103,62 @@ You pass additional options to override the default mapping.
             'attributes' => $attributes,
             'fields' => array('login', 'password')));
 ```
+Function **validate** is called by function **isValid** and **updateAttributes**.
+**validateNotBlank** takes a value to validate, error message and a field that is highlighted in red when validation fails.
 
+### View
+`application/view/Users/edit.phtml` contains users edition page.
 
-TODO: formHelper
+```php
+<?php echo renderPartial('Users/_form', array(
+    'user' => $this->user,
+    'url' => userPath($this->user->id),
+    'method' => 'PUT',
+    'title' => 'Edit user'
+));?>
+```
+
+Function **renderPartial** displays a fragment of php code using variables passed in the second argument.
+By convention partials names start with underscore.
+
+`Users/_form` looks as follows:
+
+```php
+<?php echo showErrors($this->user->getErrors()); ?>
+
+<div class="panel panel-default">
+    <div class="panel-heading"><?php echo $this->title; ?></div>
+    <div class="panel-body">
+        <?php $form = formFor($this->user); ?>
+        <?php echo $form->start($this->url, $this->method, array('class' => 'form-horizontal')); ?>
+
+        <div class="form-group">
+            <?php echo $form->label('login', array('class' => 'control-label col-lg-2')); ?>
+
+            <div class="col-lg-10">
+                <?php echo $form->textField('login') ?>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <?php echo $form->label('password', array('class' => 'control-label col-lg-2')); ?>
+
+            <div class="col-lg-10">
+                <?php echo $form->passwordField('password'); ?>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <div class="col-lg-offset-2 col-lg-10">
+                <button type="submit" class="btn btn-primary">Save</button>
+                <?php echo linkButton(array('name' => 'cancel', 'value' => 'Cancel', 'url' => usersPath(), 'class' => "btn btn-default")); ?>
+            </div>
+        </div>
+
+        <?php echo $form->end(); ?>
+    </div>
+</div>
+```
+
+Function **showErrors** displays validation errors set on our model.
+

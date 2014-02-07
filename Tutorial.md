@@ -50,7 +50,7 @@ You can run `php shell.php \\Routes` to see all routes exposed by your app.
 `Route::get('/', 'users#index');` instructs ouzo that requests to '/' are handled by method **index** in **UsersController**.
 
 ### Controller
-```
+```php
 class UsersController extends Controller
 {
     public function init()
@@ -104,7 +104,7 @@ It will contain values submitted by browser and validation errors that prevented
 Let's see our model.
 
 ### Model
-```
+```php
 class User extends Model
 {
     function __construct($attributes = array())

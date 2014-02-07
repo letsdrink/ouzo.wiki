@@ -14,7 +14,7 @@ ModelFormBuilder simplifies implementation of forms for model objects.
 
     <?= $form->textArea('description'); ?>
 
-    <?= $form->selectField('role', array('admin' => 'Administrator', 'user' => 'User')); ?>
+    <?= $form->selectField('role', array('admin' => 'Admin', 'user' => 'User')); ?>
 
 <?= $form->end(); ?>
 ```

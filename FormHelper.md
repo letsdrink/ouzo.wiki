@@ -65,9 +65,9 @@ Creates a checkbox input tag.
 
 **Example:**
 ```php
-checkboxTag("name", "true", true,  array('id' => 'my-id')) //=> <textarea name="name" id="my-id">Content</textarea>
+checkboxTag("name", "true", true,  array('class' => 'my-class')) 
 //=>
 //<input name="name" type="hidden" value="0" />
-//<input type="checkbox" value="true" checked/>
+//<input type="checkbox" value="true" checked class="class"/>
 
 ```

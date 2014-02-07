@@ -28,8 +28,8 @@ Creates a label tag.
 labelTag("name", "A Label", array('class' => 'pretty')) //=> <label for="name" class="pretty">A Label</label>
 ```
 
-## labelTag
-Creates a label tag.
+## hiddenTag
+Creates a hidden input tag.
 
 **Parameters:** `$name`, `$value`, `$attributes = array()`
 

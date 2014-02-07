@@ -2,19 +2,19 @@ ModelFormBuilder simplifies implementation of forms for model objects.
 
 ```php
 <? $form = formFor($this->user); ?>
-    <?= $form->start(userPath($this->user->id), 'post'); ?>
+  <?= $form->start(userPath($this->user->id), 'post'); ?>
 
-    <?= $form->label('login'); ?>
-    <?= $form->textField('login'); ?>
+  <?= $form->label('login'); ?>
+  <?= $form->textField('login'); ?>
 
-    <?= $form->passwordField('password'); ?>
+  <?= $form->passwordField('password'); ?>
 
-    <?= $form->checkboxField('cool'); ?>
-    <?= $form->hiddenField('hidden_field'); ?>
+  <?= $form->checkboxField('cool'); ?>
+  <?= $form->hiddenField('hidden_field'); ?>
 
-    <?= $form->textArea('description'); ?>
+  <?= $form->textArea('description'); ?>
 
-    <?= $form->selectField('role', array('admin' => 'Admin', 'user' => 'User')); ?>
+  <?= $form->selectField('role', array('admin' => 'Admin', 'user' => 'User')); ?>
 
 <?= $form->end(); ?>
 ```
@@ -23,8 +23,11 @@ In the first line
 ```php
 <? $form = formFor($this->user); ?>
 ```
-we create a form for *user* object.
+we create a form for *user* object. All methods in ModelFormBuilder take field name as the first parameter and optionally array of options (class, id etc.)
 
+Input values are taken from model object.
+Input names are inferred from model class name and field name.
+For instance, User's field login will have name="user[login]" and id="user_login".
 
 
 ## label

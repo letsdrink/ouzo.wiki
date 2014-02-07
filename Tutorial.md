@@ -72,7 +72,6 @@ You can access this variable in a view as a field ($this->users).
 In the next line we render a view. By default view name is derived from controller and method names. In this case it will be `Users/index` which means file `view/Users/index.phtml` will be used.
 You can render other views by passing a parameter to the render method.
 
-
 ```php
     ...
     public function edit()
@@ -85,7 +84,6 @@ You can render other views by passing a parameter to the render method.
     {
         $user = User::findById($this->params['id']);
         if ($user->updateAttributes($this->params['user'])) {
-            $user->update();
             $this->redirect(userPath($user->id), "User updated");
         } else {
             $this->view->user = $user;
@@ -94,8 +92,9 @@ You can render other views by passing a parameter to the render method.
     }
     ...
 ```
+Method *edit* is called when edition page is requested. It assigns `user` variable and renders view.
 
-
+Method *update* is called when updated user form is submitted. It loads a user by id and then tries to update it. If update succeeds we return redirect to the user page with message "User updated".
 Let's see our model.
 
 ### Model

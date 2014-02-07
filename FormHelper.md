@@ -38,7 +38,7 @@ Creates a hidden input tag.
 **Example:**
 ```php
 hiddenTag("name", "value", array('id' => 'my-id')) 
-//=> <input type="hidden" name="name" value="value" id="my-id"/>
+//=> <input type="hidden" id="my-id" name="name" value="value">
 ```
 
 ## textFieldTag
@@ -49,7 +49,7 @@ Creates a text input tag.
 **Example:**
 ```php
 textFieldTag("name", "value", array('id' => 'my-id')) 
-//=> <input type="text" name="name" value="value" id="my-id"/>
+//=> <input type="text" id="my-id" name="name" value="value">
 ```
 
 ## textAreaTag
@@ -60,7 +60,7 @@ Creates a textarea tag.
 **Example:**
 ```php
 textAreaTag("name", "Content", array('id' => 'my-id')) 
-//=> <textarea name="name" id="my-id">Content</textarea>
+//=> <textarea id="my-id" name="name">Content</textarea>
 ```
 
 ## checkboxTag
@@ -72,8 +72,8 @@ Creates a checkbox input tag.
 ```php
 checkboxTag("name", "true", true,  array('class' => 'my-class')) 
 //=>
-//<input name="name" type="hidden" value="0" />
-//<input type="checkbox" value="true" checked class="class"/>
+//<input name="name" type="hidden" value="0">
+//<input type="checkbox" value="true" id="name" name="name" class="my-class" checked="">
 
 ```
 

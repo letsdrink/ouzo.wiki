@@ -10,3 +10,4 @@ Documentation:
 * [[FluentArray]]
 * [[Strings]]
 * [[FormHelper]]
+* [[ModelFormBuilder]]

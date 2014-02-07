@@ -57,3 +57,17 @@ Creates a textarea tag.
 ```php
 textAreaTag("name", "Content", array('id' => 'my-id')) //=> <textarea name="name" id="my-id">Content</textarea>
 ```
+
+## checkboxTag
+Creates a checkbox input tag.
+
+**Parameters:** `$name`, `$value`, `$checked`, `$attributes = array()`
+
+**Example:**
+```php
+checkboxTag("name", "true", true,  array('id' => 'my-id')) //=> <textarea name="name" id="my-id">Content</textarea>
+//=>
+//<input name="name" type="hidden" value="0" />
+//<input type="checkbox" value="true" checked/>
+
+```

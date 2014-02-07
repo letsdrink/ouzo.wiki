@@ -76,3 +76,19 @@ checkboxTag("name", "true", true,  array('class' => 'my-class'))
 //<input type="checkbox" value="true" checked class="class"/>
 
 ```
+
+## selectTag
+Creates a select tag.
+
+**Parameters:** `$name`, `$items = array()`, `$value`, `$attributes = array()`, `$promptOption = null`
+
+**Example:**
+```php
+selectTag('status', array('bob' => 'Bob', 'fred' => 'Fred'), array('bob'), array('class' => "my-select"))
+//=>
+//<select id="status" name="status" class="my-select">
+//  <option value="bob" selected="">Bob</option>
+//  <option value="fred">Fred</option>
+//</select>
+
+```

@@ -1,7 +1,7 @@
 ## label
 Creates a label tag.
 
-**Parameters:** `$field, `$options = array()`
+**Parameters:** `$field`, `$options = array()`
 
 **Example:**
 ```php

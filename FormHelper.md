@@ -37,3 +37,23 @@ Creates a hidden input tag.
 ```php
 hiddenTag("name", "value", array('id' => 'my-id')) //=> <input type="hidden" name="name" value="value" id="my-id"/>
 ```
+
+## textFieldTag
+Creates a text input tag.
+
+**Parameters:** `$name`, `$value`, `$attributes = array()`
+
+**Example:**
+```php
+textFieldTag("name", "value", array('id' => 'my-id')) //=> <input type="text" name="name" value="value" id="my-id"/>
+```
+
+## textAreaTag
+Creates a textarea tag.
+
+**Parameters:** `$name`, `$content`, `$attributes = array()`
+
+**Example:**
+```php
+textAreaTag("name", "Content", array('id' => 'my-id')) //=> <textarea name="name" id="my-id">Content</textarea>
+```

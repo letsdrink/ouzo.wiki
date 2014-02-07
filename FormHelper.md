@@ -116,6 +116,6 @@ Creates a form tag.
 ```php
 formTag('url', 'post', array('class' => "my-select"))
 //=>
-//<form class="my-select" action="url" method="POST">    </form>
+//<form class="my-select" action="url" method="POST">
 
 ```

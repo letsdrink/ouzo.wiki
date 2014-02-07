@@ -1,13 +1,13 @@
-
-## labelTag
+## label
 Creates a label tag.
 
-**Parameters:** `$name`, `$content`, `$attributes = array()`
+**Parameters:** `$field, `$options = array()`
 
 **Example:**
 ```php
-labelTag("name", "A Label", array('class' => 'pretty')) 
+$form->label("name", array('class' => 'pretty')) 
 //=> <label for="name" class="pretty">A Label</label>
+// assuming that there's a translation for modelName.name e.g. user.name => A Label
 ```
 
 ## hiddenTag

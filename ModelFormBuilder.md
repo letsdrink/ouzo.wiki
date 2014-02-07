@@ -10,15 +10,15 @@ $form->label("name", array('class' => 'pretty'))
 // assuming that there's a translation for modelName.name e.g. user.name => A Label
 ```
 
-## hiddenTag
+## hiddenField
 Creates a hidden input tag.
 
-**Parameters:** `$name`, `$value`, `$attributes = array()`
+**Parameters:** `$field`, `$options = array()`
 
 **Example:**
 ```php
-hiddenTag("name", "value", array('id' => 'my-id')) 
-//=> <input type="hidden" id="my-id" name="name" value="value">
+$form->hiddenField("name", array('id' => 'my-id'))
+//=> <input type="hidden" id="my-id" name="user[name]" value="">
 ```
 
 ## textField

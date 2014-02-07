@@ -15,7 +15,8 @@ Creates a link tag.
 
 **Example:**
 ```php
-linkTo("Name", "url", array('class' => 'btn')) //=> <a href="url" class="btn">Name</a>
+linkTo("Name", "url", array('class' => 'btn')) 
+//=> <a href="url" class="btn">Name</a>
 ```
 
 ## labelTag
@@ -25,7 +26,8 @@ Creates a label tag.
 
 **Example:**
 ```php
-labelTag("name", "A Label", array('class' => 'pretty')) //=> <label for="name" class="pretty">A Label</label>
+labelTag("name", "A Label", array('class' => 'pretty')) 
+//=> <label for="name" class="pretty">A Label</label>
 ```
 
 ## hiddenTag
@@ -35,7 +37,8 @@ Creates a hidden input tag.
 
 **Example:**
 ```php
-hiddenTag("name", "value", array('id' => 'my-id')) //=> <input type="hidden" name="name" value="value" id="my-id"/>
+hiddenTag("name", "value", array('id' => 'my-id')) 
+//=> <input type="hidden" name="name" value="value" id="my-id"/>
 ```
 
 ## textFieldTag
@@ -45,7 +48,8 @@ Creates a text input tag.
 
 **Example:**
 ```php
-textFieldTag("name", "value", array('id' => 'my-id')) //=> <input type="text" name="name" value="value" id="my-id"/>
+textFieldTag("name", "value", array('id' => 'my-id')) 
+//=> <input type="text" name="name" value="value" id="my-id"/>
 ```
 
 ## textAreaTag
@@ -55,7 +59,8 @@ Creates a textarea tag.
 
 **Example:**
 ```php
-textAreaTag("name", "Content", array('id' => 'my-id')) //=> <textarea name="name" id="my-id">Content</textarea>
+textAreaTag("name", "Content", array('id' => 'my-id')) 
+//=> <textarea name="name" id="my-id">Content</textarea>
 ```
 
 ## checkboxTag

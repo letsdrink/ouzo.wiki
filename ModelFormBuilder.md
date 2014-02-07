@@ -1,1 +1,86 @@
-sdfsdf
+
+## labelTag
+Creates a label tag.
+
+**Parameters:** `$name`, `$content`, `$attributes = array()`
+
+**Example:**
+```php
+labelTag("name", "A Label", array('class' => 'pretty')) 
+//=> <label for="name" class="pretty">A Label</label>
+```
+
+## hiddenTag
+Creates a hidden input tag.
+
+**Parameters:** `$name`, `$value`, `$attributes = array()`
+
+**Example:**
+```php
+hiddenTag("name", "value", array('id' => 'my-id')) 
+//=> <input type="hidden" id="my-id" name="name" value="value">
+```
+
+## textField
+Creates a text input tag.
+
+**Parameters:** `$name`, `$value`, `$attributes = array()`
+
+**Example:**
+```php
+$form->textField('login')
+//=> <input type="text" id="user_login" name="user[login]" value="thulium">
+```
+
+## textArea
+Creates a textarea tag.
+
+**Parameters:** `$field`, `$options = array()`
+
+**Example:**
+```php
+$form->textArea("name")
+//=> <textarea id="user_name" name="user[name]"></textarea>
+```
+
+## checkboxField
+Creates a checkbox input tag.
+
+**Parameters:** `$field`, `$options = array()`
+
+**Example:**
+```php
+$form->checkboxField("cool",  array('class' => 'my-class'))
+//=>
+//<input type="checkbox" value="1" id="user_cool" name="user[cool]" class="my-class">
+//<input name="user[cool]" type="hidden" value="0">
+
+```
+
+## selectField
+Creates a select tag.
+
+**Parameters:** `$field`, `$items = array()`, `$options = array()`, `$promptOption = null`
+
+**Example:**
+```php
+$form->selectField('person', array('bob' => 'Bob', 'fred' => 'Fred'), array('class' => "my-select"), 'select person')
+//=>
+//<select id="user_person" name="user[person]" class="my-select">
+//  <option value="" selected="">select person</option>
+//  <option value="bob">Bob</option><option value="fred">Fred</option>
+//</select>
+```
+
+## passwordField
+Creates a password input tag.
+
+**Parameters:** `$field`, `$options = array()`
+
+**Example:**
+```php
+$form->passwordField("name",  array('class' => 'my-class')) 
+//=>
+//<input type="password" id="user_password" name="user[password]" value="value">
+
+```

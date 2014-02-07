@@ -27,7 +27,7 @@ we create a form for *user* object. All methods in ModelFormBuilder take field n
 
 Input values are taken from model object.
 Input names are inferred from model class name and field name.
-For instance, User's field login will have name="user[login]" and id="user_login".
+For instance, User's field login will have `name="user[login]"` and `id="user_login"`.
 
 
 ## label

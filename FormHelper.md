@@ -15,5 +15,17 @@ Creates a link tag.
 
 **Example:**
 ```php
-linkTo("Name", "url", array('class' => 'btn')) // => <a href="url" class="btn">Name</a>
+linkTo("Name", "url", array('class' => 'btn')) //=> <a href="url" class="btn">Name</a>
 ```
+
+## labelTag
+Creates a label tag.
+
+**Parameters:** `$name`, `$content`, `$attributes = array()`
+
+**Example:**
+```php
+labelTag("name", "A Label", array('class' => 'pretty')) //=> <label for="name" class="pretty">A Label</label>
+```
+
+

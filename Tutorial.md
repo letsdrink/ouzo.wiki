@@ -3,6 +3,8 @@ We’re going to create a new Ouzo app called myproject.
 
 We will start with the default skeleton.
 
+Composer is required (http://getcomposer.org).
+
 `composer.phar create-project letsdrink/ouzo-app:dev-master myproject`
 
 This will create an Ouzo application called myproject in a directory called myproject.

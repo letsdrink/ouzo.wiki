@@ -9,3 +9,4 @@ Documentation:
 * [[Arrays]]
 * [[FluentArray]]
 * [[Strings]]
+* [[FormHelper]]

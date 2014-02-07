@@ -72,6 +72,30 @@ You can access this variable in a view as a field ($this->users).
 In the next line we render a view. By default view name is derived from controller and method names. In this case it will be `Users/index` which means file `view/Users/index.phtml` will be used.
 You can render other views by passing a parameter to the render method.
 
+
+```php
+    ...
+    public function edit()
+    {
+        $this->view->user = User::findById($this->params['id']);
+        $this->view->render();
+    }
+
+    public function update()
+    {
+        $user = User::findById($this->params['id']);
+        if ($user->updateAttributes($this->params['user'])) {
+            $user->update();
+            $this->redirect(userPath($user->id), "User updated");
+        } else {
+            $this->view->user = $user;
+            $this->view->render('Users/edit');
+        }
+    }
+    ...
+```
+
+
 Let's see our model.
 
 ### Model

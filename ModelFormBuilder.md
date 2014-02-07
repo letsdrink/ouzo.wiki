@@ -8,7 +8,8 @@
         <?php echo $form->textField('login') ?>
         <?php echo $form->textArea("name") ; ?>
         <?php echo $form->passwordField("password") ; ?>
-        <?php echo $form->selectField('person', array('bob' => 'Bob', 'fred' => 'Fred'), array('class' => "my-select"), 'select person'); ?>
+        <?php echo $form->selectField('person', array('bob' => 'Bob', 'fred' => 'Fred')); ?>
+
 <?php echo $form->end(); ?>
 ```
 

@@ -360,6 +360,20 @@ Ouzo will query db for products, then load all corresponding categories with one
 SELECT products.* FROM products
 SELECT categories.* FROM categories WHERE id IN (?, ?, ..,) Params: [product1.category_id, product2.category_id, ..., productN.category_id]
 ```
+You can chain `with` methods.
+You can also use `with` to fetch nested relations.
+
+```php
+$orders = Order::where()
+   ->with('product->category')
+   ->fetchAll();
+```
+Ouzo will first load all matching orders, then their products, and then products' categories:
+```sql
+SELECT orders.* FROM orders
+SELECT products.* FROM products WHERE id IN (?, ?, ...)
+SELECT categories.* FROM categories WHERE id IN (?, ?, ...)
+```
 
 ## Count
 ### Count all records

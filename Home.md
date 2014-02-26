@@ -12,3 +12,4 @@ Documentation:
 * [[Cache]] - general-purpose cache
 * [[FormHelper]]
 * [[ModelFormBuilder]]
+* [[Model Generator]]

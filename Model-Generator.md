@@ -50,7 +50,7 @@ OPTIONS are:
 
 * `-t=table_name` _[required]_ - table name for a Model that you want generate
 * `-c=ClassName` _[optional]_ - specify this option to override Model class name
-* `-f=/path/to/file.php` _[optional]_ - specify a destination file for the generated class. If file already exists, it will not be overwritten.
+* `-f=/path/to/file.php` _[optional]_ - specify a destination file for the generated class. **If file already exists, it will not be overwritten**.
 * `-p=prefix` _[optional]_ _[default: **t** ]_ - table prefix. Prefix is omitted in class name. E.g. for **t_users** table, **User** Model class will be generated. 
 
 If no option is specified application will print the help message

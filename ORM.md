@@ -375,6 +375,10 @@ SELECT products.* FROM products WHERE id IN (?, ?, ...)
 SELECT categories.* FROM categories WHERE id IN (?, ?, ...)
 ```
 
+For `hasOne` and `belongsTo` relations you can use `join` instead.
+However, joins with `hasMany` relations will not fetch associated objects so `with` is the only way of fetching them eagerly.
+
+
 ## Count
 ### Count all records
 Counting all records of given type:

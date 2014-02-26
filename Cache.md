@@ -1,5 +1,5 @@
 ## memoize
-Caches the given closure using filename:line as a key.
+Caches the result of the given closure using filename:line as a key.
 
 **Parameters:** `$function`
 

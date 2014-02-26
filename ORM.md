@@ -94,6 +94,19 @@ You can check if a model object is valid by calling `Model::isValid` method.
 If validation fails it returns false and sets errors attribute.
 You can then see what was wrong calling `getErrors` (for error messages) or `getErrorFields` (for invalid fields).
 
+If your object has relations to other objects and you want to validate them altogether you can call 
+`validateAssociated` method passing other objects.
+
+```php
+    public function validate()
+    {
+        parent::validate();
+        $this->validateAssociated($this->child);
+    }
+```
+
+Validation is provided by `Validatable` class. You can easily add validation to other classes by extending `Validatable`. 
+
 ## Fetching objects
 
 ## Relations

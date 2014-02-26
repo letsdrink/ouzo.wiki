@@ -111,23 +111,86 @@ Validation is provided by `Validatable` class. You can easily add validation to 
 
 ## Relations
 
-**class** - associated class name.
-**foreignKey** - foreign key, 
-**referencedColumn** - column referenced by the foreign key. By default it's the primary key of the referenced class.
+Relations are used to express associations between Models.
+You can access relation objects using Model properties (just like other attributes).
+Relation object are lazy-loaded when they are accessed for the first time and cached for subsequent use.
 
-Note that **foreignKey** and **referencedColumn** mean different things depending on relation type.
+For instance, if you have a `User` model that belongs to a `Group`:
+```php
+$group = Group::create(['name' => 'Admin']);
+$user = User::create(['login' => 'bob', 'group_id' => $group->id]);
+```
+You can access user's group as follows:
+```php
+echo $user->group->name;
+```
 
+### Defining relation
+
+Ouzo supports 3 types of associations:
 ### Belongs to
-Expresses 1-1 relationship. Use `belongsTo` in a class that contains the foreign key.
+Expresses 1-1 relationship. It's specified by `belongsTo` parameter.
+Use `belongsTo` in a class that contains the foreign key.
 
 ### Has one
-Expresses 1-1 relationship. Use `hasOne` in a class that contains the key referenced by the foreign key.
+Expresses 1-1 relationship. It's specified by `hasOne` parameter.
+Use `hasOne` in a class that contains the key referenced by the foreign key.
 
 ### Has many
-Expresses One-to-many relationship.
+Expresses One-to-many relationship. It's specified by `hasMany` parameter.
 
+
+Relations are defined by following parameters:
+* **class** - associated class name.
+* **foreignKey** - foreign key.
+* **referencedColumn** - column referenced by the foreign key. By default it's the primary key of the referenced class.
+
+Note that **foreignKey** and **referencedColumn** mean different things depending on the relation type.
+
+
+Let's see an example.
+We have products that are assigned to exactly one category, and categories that can have multiple products.
+
+```php
+class Category extends Model {
+    public function __construct($attributes = array()) {
+        parent::__construct(array(
+            'hasMany' => array(
+                 'products' => array('class' => 'Product', 'foreignKey' => 'category_id')
+            ),
+            'attributes' => $attributes,
+            'fields' => array('name')));
+    }
+}
+```
+`foreignKey` in `Category` specifies column in `Product` that references the `categories` table.
+Parameter `referencedColumn` was omitted so the Category's primary key will be used by default.
+
+```php
+class Product extends Model {
+    public function __construct($attributes = array()) {
+        parent::__construct(array(
+            'attributes' => $attributes,
+            'belongsTo' => array(
+                'category' => array('class' => 'Category', 'foreignKey' => 'category_id'),
+            ),
+            'fields' => array('description', 'name', 'category_id')));
+    }
+}
+```
+`foreignKey` in `Product` specifies column in `Product` that references the `categories` table.
+Parameter `referencedColumn` was omitted so again the Category's primary key will be used.
 
 ### Inline 
+If you want to join your class with another class without specifying the relation in the constructor, you can pass a relation object to the `join` method
+
+```php
+User::join(Relation::inline(array(
+  'class' => 'Animal', 
+  'foreignKey' => 'name', 
+  'localKey' => 'strange_column_in_users'
+)))->fetchAll();
+```
 
 # Query builder
 ## Where

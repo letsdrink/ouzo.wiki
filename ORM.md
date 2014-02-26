@@ -76,6 +76,24 @@ Issued sql query:
 UPDATE users set name = ? WHERE name = ? Params: ['eric', 'bob']
 ```
 ## Validation
+You can validate the state of objects with `Model::validate` method.
+Just override it in you model and implement all necessary checks.
+
+```php
+    public function validate()
+    {
+        parent::validate();
+        $this->validateNotBlank($this->name, 'Name cannot be blank.', 'name');
+        $this->validateTrue($this->accepted, 'Accepted should be true');
+    }
+```
+Second parameter specifies the message that will be used in the case of error.
+Third parameter specifies the field name so that the corresponding input can be highlighted in the html form.
+
+You can check if a model object is valid by calling `Model::isValid` method.
+If validation fails it returns false and sets errors attribute.
+You can then see what was wrong calling `getErrors` (for error messages) or `getErrorFields` (for invalid fields).
+
 ## Fetching objects
 
 ## Relations

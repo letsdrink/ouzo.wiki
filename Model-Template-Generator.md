@@ -9,7 +9,7 @@ Generate Model class body for table **users** containing three columns: _id_, _l
 
 `php shell.php \\ModelTemplateGenerator -t=users`
 
-Should output model User:
+The command should output a model class **User**:
 ~~~~
 <?php
 namespace Model;

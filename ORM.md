@@ -71,7 +71,7 @@ You can update specific columns in records matching given criteria.
 $affectedRows = User::where(array('name' => 'bob'))->update(array('name' => 'eric'));
 ```
 
-Query:
+Issued sql query:
 ```sql
 UPDATE users set name = ? WHERE name = ? Params: ['eric', 'bob']
 ```

@@ -9,5 +9,6 @@ Documentation:
 * [[Arrays]]
 * [[FluentArray]]
 * [[Strings]]
+* [[Cache]]
 * [[FormHelper]]
 * [[ModelFormBuilder]]

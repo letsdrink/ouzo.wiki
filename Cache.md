@@ -11,6 +11,14 @@ $countries = Cache::get("countries", function() {
 })
 ```
 
+## put
+Stores the given object in the cache.
+**Parameters:** `$key`, `$object`
+
+## contains
+Returns true if cache contains an object for the given key
+**Parameters:** `$key`
+
 ## memoize
 Caches the result of the given closure using filename:line as a key.
 

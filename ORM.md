@@ -110,10 +110,22 @@ Validation is provided by `Validatable` class. You can easily add validation to 
 ## Fetching objects
 
 ## Relations
+
+**class**
+**foreignKey**
+**referencedColumn**
+
 ### Belongs to
+Expresses 1-1 relationship. Use `belongsTo` in a class that contains the foreign key.
+
 ### Has one
+Expresses 1-1 relationship. Use `hasOne` in a class that contains the key referenced by the foreign key.
+
 ### Has many
-### Inline
+Expresses One-to-many relationship.
+
+
+### Inline 
 
 # Query builder
 ## Where

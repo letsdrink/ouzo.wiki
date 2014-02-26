@@ -111,9 +111,11 @@ Validation is provided by `Validatable` class. You can easily add validation to 
 
 ## Relations
 
-**class**
-**foreignKey**
-**referencedColumn**
+**class** - associated class name.
+**foreignKey** - foreign key, 
+**referencedColumn** - column referenced by the foreign key. By default it's the primary key of the referenced class.
+
+Note that **foreignKey** and **referencedColumn** mean different things depending on relation type.
 
 ### Belongs to
 Expresses 1-1 relationship. Use `belongsTo` in a class that contains the foreign key.

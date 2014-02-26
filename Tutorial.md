@@ -9,35 +9,29 @@ Composer is required (http://getcomposer.org).
 
 This will create an Ouzo application called myproject in a directory called myproject.
 
-Now we have to update the configuration in `myproject/config/prod/ConfigPanel.php`
+Now we have to update the configuration in `myproject/config/prod/config.php`
 
-We need to configure the application path:
+We need to configure the application path (if you use composer it should be already there):
 `$config['global']['prefix_system'] = '/myproject';`
 
-and db connection:
+and db connection (same for composer):
 
 ```php
-$config['db']['dbname'] = 'app';
-$config['db']['user'] = 'user';
-$config['db']['pass'] = 'passwd';
+$config['db']['dbname'] = 'myproject';
+$config['db']['user'] = 'ouzo';
+$config['db']['pass'] = 'password';
 $config['db']['driver'] = 'pgsql';
 $config['db']['host'] = '127.0.0.1';
 $config['db']['port'] = '5432';
 ```
 
-Make sure that the db exists. If you use postgres, you can type these commands in the terminal:
-`createdb -e -O user app`
-
-Next, we have to prepare the db schema:
+Make sure that the db and user exist. Next, we have to prepare the db schema:
 `./db.sh db:migrate`
 
 This will run the default migration and create default tables.
 
-//TODO apache config
-
 At this point, you can open [http://localhost/myproject](http://localhost/myproject) in your browser.
 You can click around and test sample user management.
-
 
 ## Skeleton app explained
 

@@ -23,20 +23,15 @@ _Model_ constructor accepts the following parameters:
 * **'fields'** - mapped column names
 * **'attributes'** -  array of `column => value`
 
+Columns specified by **'fields'** parameter will be exposed with magic getter and setter.
 
-
-
-## Relations
-### Belongs to
-### Has one
-### Has many
-### Inline
 
 # Working with model objects
 ## Creating new instances
 
-You can create an instance using Model's constructor or `Model::newInstance` method. They both take an array of attributes as a parameter.
+You can create an instance using Model's constructor or `Model::newInstance` method. They both take an array of attributes as an optional parameter.
 ```php
+$user = new User();
 $user = new User(array('name' => 'bob'));
 
 $user = User::newInstance(array('name' => 'bob'));
@@ -51,6 +46,24 @@ If validation fails, ValidationException is thrown.
 
 ## Saving and updating
 
+You can save a new instance using `insert` method. It returns the value of the primary key of the newly inserted row.
+
+You can update an existing object using `update` method. 
+
+If you are not sure if an object was already saved you can call `insertOrUpdate` method.
+
+```php
+$product = new Product();
+$product->name = 'Phone';
+
+$id = $product->insert();
+
+$product->name = 'Super Phone';
+$product->update();
+
+$product->name = 'Phone';
+$product->insertOrUpdate();
+```
 ## Update of multiple records
 You can update specific columns in records matching given criteria.
 
@@ -64,6 +77,12 @@ UPDATE users set name = ? WHERE name = ? Params: ['eric', 'bob']
 ```
 ## Validation
 ## Fetching objects
+
+## Relations
+### Belongs to
+### Has one
+### Has many
+### Inline
 
 # Query builder
 ## Where

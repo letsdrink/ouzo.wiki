@@ -23,7 +23,7 @@ _Model_ constructor accepts the following parameters:
 * **'fields'** - mapped column names
 * **'attributes'** -  array of `column => value`
 
-Columns specified by **'fields'** parameter will be exposed with magic getter and setter.
+Columns specified by **'fields'** parameter are exposed with magic getter and setter.
 
 
 # Working with model objects
@@ -109,6 +109,24 @@ Validation is provided by `Validatable` class. You can easily add validation to 
 
 ## Fetching objects
 
+#### findById($id)
+Loads object for the given primary key. If object does not exist, exception is thrown
+
+#### findByIdOrNull($id)
+Loads object for the given primary key. If object does not exist, null is returned.
+
+#### findBySql($nativeSql, $params = array())
+Executes a native sql and returns an array of model objects created by passing every result row to the model constructor.
+* $nativeSql - database specific sql
+* $params - bind parameters
+
+```php
+User::findBySql('select * from users');
+
+User::findBySql('select * from users where login like ?', "%cat%");
+```
+Normally, there's no reason to use `findBySql` as ouzo provides powerful query builder described in another section.
+
 ## Relations
 
 Relations are used to express associations between Models.
@@ -125,23 +143,21 @@ You can access user's group as follows:
 echo $user->group->name;
 ```
 
-### Defining relation
 
 Ouzo supports 3 types of associations:
-### Belongs to
+#### Belongs to
 Expresses 1-1 relationship. It's specified by `belongsTo` parameter.
 Use `belongsTo` in a class that contains the foreign key.
 
-### Has one
+#### Has one
 Expresses 1-1 relationship. It's specified by `hasOne` parameter.
 Use `hasOne` in a class that contains the key referenced by the foreign key.
 
-### Has many
+#### Has many
 Expresses One-to-many relationship. It's specified by `hasMany` parameter.
 
-
 Relations are defined by following parameters:
-* **class** - associated class name.
+* **class** - name of the associated class.
 * **foreignKey** - foreign key.
 * **referencedColumn** - column referenced by the foreign key. By default it's the primary key of the referenced class.
 
@@ -149,6 +165,7 @@ Note that **foreignKey** and **referencedColumn** mean different things dependin
 
 
 Let's see an example.
+
 We have products that are assigned to exactly one category, and categories that can have multiple products.
 
 ```php
@@ -181,7 +198,8 @@ class Product extends Model {
 `foreignKey` in `Product` specifies column in `Product` that references the `categories` table.
 Parameter `referencedColumn` was omitted so again the Category's primary key will be used.
 
-### Inline 
+
+### Inline Relation
 If you want to join your class with another class without specifying the relation in the constructor, you can pass a relation object to the `join` method
 
 ```php

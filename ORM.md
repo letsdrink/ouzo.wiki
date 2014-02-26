@@ -348,6 +348,18 @@ echo $order->product->category->name;
 ```
 
 ## With
+`ModelQueryBuilder::with` method instructs ouzo to fetch results with their relations.
+
+The following code will return products with their categories.
+```php
+$products = Product::where()->with('category')->fetchAll();
+```
+Ouzo will query db for products, then load all corresponding categories with one query.
+
+```sql
+SELECT products.* FROM products
+SELECT categories.* FROM categories WHERE id IN (?, ?, ..,) Params: [product1.category_id, product2.category_id, ..., productN.category_id]
+```
 
 ## Count
 ### Count all records

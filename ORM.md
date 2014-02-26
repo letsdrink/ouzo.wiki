@@ -313,7 +313,6 @@ SELECT users.*, products.* FROM users LEFT JOIN products ON products.user_id = u
 ```
 ### Multiple joins / join chaining
 ### Nested joins
-### Join with null references
 ## With
 ## Count
 ### Count all records

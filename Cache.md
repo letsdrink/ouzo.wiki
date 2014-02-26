@@ -1,3 +1,6 @@
+Simple request scope cache.
+
+
 ## get
 Returns object from cache.
 If there's no object for the given key and $functions is passed, $function result will be stored in cache under the given key.

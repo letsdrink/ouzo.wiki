@@ -1,4 +1,4 @@
-Model template generator is console tool for creating Model classes. Generator read information about database table and transform it into Ouzo Model class.
+Model template generator is a console tool for creating Model classes. Generator reads information about database table and transforms it into Ouzo Model class.
 
 ### Basic example
 Change current path to project directory (e.g. myproject):
@@ -35,9 +35,9 @@ class User extends Model
     }
 }
 ~~~~
-As you see _id_ is table primary key.
+As you can see _id_ is the primary key.
 
-You could save automatically generated class to file by specifying `-f=/path/to/file.php` option.
+You could save automatically generated class to a file by specifying `-f=/path/to/file.php` option.
 
 ### Model Template Generator options
 
@@ -45,10 +45,10 @@ You could save automatically generated class to file by specifying `-f=/path/to/
 
 OPTIONS are:
 
-* `-t=table_name` _[required]_ - table name for Model that you want generate
+* `-t=table_name` _[required]_ - table name for a Model that you want generate
 * `-c=ClassName` _[optional]_ - specify this option to override Model class name
-* `-f=/path/to/file.php` _[optional]_ - specify file to save generated class. If file already exist will not be overwritten.
-* `-p=prefix` _[optional]_ _[default: **t** ]_ - table prefix. Prefix is omitted in class name. E.g. for **t_users** table will be generated Model **User**. 
+* `-f=/path/to/file.php` _[optional]_ - specify a destination file for the generated class. If file already exists, it will not be overwritten.
+* `-p=prefix` _[optional]_ _[default: **t** ]_ - table prefix. Prefix is omitted in class name. E.g. for **t_users** table, **User** Model class will be generated. 
 
-If no option specified application will print help message
+If no option is specified application will print the help message
 

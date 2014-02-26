@@ -1,4 +1,5 @@
-Model template generator is a console tool for creating Model classes. Generator reads information about database table and transforms it into Ouzo Model class.
+Model template generator is a console tool for creating Model classes for existing tables. 
+Generator reads information about database table and transforms it into Ouzo Model class.
 
 ### Basic example
 Change current path to project directory (e.g. myproject):

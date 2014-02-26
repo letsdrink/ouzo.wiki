@@ -35,6 +35,18 @@ _Model_ constructor accepts the following parameters:
 # Working with model objects
 ## Creating new instances
 ## Saving and updating
+
+### Update
+Updates specific columns in records matching given criteria.
+
+```php
+$affectedRows = User::where(array('name' => 'bob'))->update(array('name' => 'eric'));
+```
+
+Query:
+```sql
+UPDATE users set name = ? WHERE name = ? Params: ['eric', 'bob']
+```
 ## Validation
 ## Fetching objects
 
@@ -217,15 +229,5 @@ Query:
 SELECT users.* FROM users ORDER BY login asc, id desc
 ```
 
-## Update
-Updates specific columns in records matching given criteria.
 
-```php
-$affectedRows = User::where(array('name' => 'bob'))->update(array('name' => 'eric'));
-```
-
-Query:
-```sql
-UPDATE users set name = ? WHERE name = ? Params: ['eric', 'bob']
-```
-        
+       

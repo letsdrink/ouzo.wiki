@@ -34,6 +34,19 @@ _Model_ constructor accepts the following parameters:
 
 # Working with model objects
 ## Creating new instances
+
+You can create an instance using Model's constructor. It takes array of attributes as a parameter.
+```php
+$user = new User(array('name' => 'bob'));
+```
+Instances created using constructor are not inserted into db. Validation is also not performed.
+
+If you want to create, validate and save an instance, you can use `Model::create` method.
+```php
+$user = User::create(array('name' => 'bob'));
+```
+If validation fails, ValidationException is thrown.
+
 ## Saving and updating
 
 ## Update of multiple records

@@ -271,6 +271,12 @@ Or shortened equivalent:
 User:all();
 ```
 ## Join
+
+Types:
+* `Model::join` - left join,
+* `Model::innerJoin` - inner join,
+* `Model::rightJoin` - right join.
+
 ### Relation definition
 As a first step relations have to be defined inside a Model class. Let's say there is User, which has one Product. User definition needs `hasOne` relation:
 ```php
@@ -312,8 +318,37 @@ Query:
 SELECT users.*, products.* FROM users LEFT JOIN products ON products.user_id = users.id WHERE products.name = ? Params: ["app"]
 ```
 ### Multiple joins / join chaining
+
+You can chain join clauses:
+
+```php
+User::join('product')
+   ->join('group')->fetchAll();
+```
+
 ### Nested joins
+You can join models through other models with nested joins.
+
+Let's assume that you have Order that has Product and Product has Category:
+```php
+$order = Order::join('product->category')->fetch();
+```
+
+```sql
+SELECT orders.*, products.*, categories.* 
+FROM orders 
+LEFT JOIN products ON products.id = orders.product_id 
+LEFT JOIN categories ON categories.id = products.category_id
+```
+
+Returned order will contain fetched product and that product will contain category.
+The following code will echo category's name without querying db:
+```php
+echo $order->product->category->name;
+```
+
 ## With
+
 ## Count
 ### Count all records
 Counting all records of given type:

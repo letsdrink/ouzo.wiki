@@ -13,10 +13,12 @@ $countries = Cache::get("countries", function() {
 
 ## put
 Stores the given object in the cache.
+
 **Parameters:** `$key`, `$object`
 
 ## contains
-Returns true if cache contains an object for the given key
+Returns true if cache contains an object for the given key.
+
 **Parameters:** `$key`
 
 ## memoize

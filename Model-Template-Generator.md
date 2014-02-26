@@ -37,7 +37,7 @@ class User extends Model
 ~~~~
 As you can see $_fields lists all `users` table columns (except for id which is specified by `'primaryKey'` parameter).
 
-You could save automatically generated class to a file by specifying `-f=/path/to/file.php` option.
+You could save the generated class to a file by specifying `-f=/path/to/file.php` option.
 
 ### Model Template Generator options
 

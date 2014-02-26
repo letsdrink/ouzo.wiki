@@ -37,7 +37,7 @@ _Model_ constructor accepts the following parameters:
 ## Saving and updating
 
 ## Update of multiple records
-Updates specific columns in records matching given criteria.
+You can update specific columns in records matching given criteria.
 
 ```php
 $affectedRows = User::where(array('name' => 'bob'))->update(array('name' => 'eric'));

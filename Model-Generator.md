@@ -1,4 +1,4 @@
-Model template generator is a console tool for creating Model classes for existing tables. 
+Model generator is a console tool for creating Model classes for existing tables. 
 Generator reads information about database table and transforms it into Ouzo Model class.
 
 ### Basic example
@@ -8,7 +8,7 @@ Change current path to project directory (e.g. myproject):
 
 Generate Model class body for table **users** containing three columns: _id_, _login_, _password_:
 
-`php shell.php \\ModelTemplateGenerator -t=users`
+`php shell.php \\ModelGenerator -t=users`
 
 The command should output a model class **User**:
 ~~~~
@@ -40,9 +40,9 @@ As you can see $_fields lists all `users` table columns (except for id which is 
 
 You could save the generated class to a file by specifying `-f=/path/to/file.php` option.
 
-### Model Template Generator options
+### Model Generator options
 
-`php shell.php \\ModelTemplateGenerator OPTIONS`
+`php shell.php \\ModelGenerator OPTIONS`
 
 OPTIONS are:
 

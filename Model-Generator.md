@@ -1,6 +1,8 @@
 Model generator is a console tool for creating Model classes for existing tables. 
 Generator reads information about database table and transforms it into Ouzo Model class.
 
+Support for: MySQL and PostgreSQL.
+
 ### Basic example
 Change current path to project directory (e.g. myproject):
 

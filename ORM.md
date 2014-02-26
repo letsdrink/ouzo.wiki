@@ -36,7 +36,7 @@ _Model_ constructor accepts the following parameters:
 ## Creating new instances
 ## Saving and updating
 
-### Update
+## Update of multiple records
 Updates specific columns in records matching given criteria.
 
 ```php

@@ -40,14 +40,33 @@ class UsersControllerTest extends ControllerTestCase
 
 
 ### Assertions
-* assertRedirectsTo
-* assertRenders
+* `assertRedirectsTo($path)`
+* `assertRenders($viewName)` - asserts that the given view was rendered
 
-* assertAssignsModel
-* assertAssignsValue
+* `assertAssignsModel($variable, $modelObject)` - asserts that a model object was assigned to a view
+* `assertAssignsValue($variable, $value)`
 
-* assertRendersContent
-* assertRenderedContentContains
+* `assertRenderedContent()` - returns StringAssert for rendered content.
+
+```php
+$this->assertRenderedContent()->startsWith('<html>')->matches('/bob\w+/');
+```
+
+## String assertions
+
+Sample usage:
+```php
+Assert::thatString("Frodo")
+     ->startsWith("Fro")->endsWith("do")
+     ->contains("rod")->doesNotContain("fro")
+     ->hasSize(5);
+
+Assert::thatString("Frodo")->matches('/Fro\w+/');
+Assert::thatString("Frodo")->isEqualToIgnoringCase("frodo");
+Assert::thatString("Frodo")->isEqualTo("Frodo");
+Assert::thatString("Frodo")->isEqualNotTo("asd");
+```
+
 
 ## Array assertions
 Fluent array assertion to simplify your tests.

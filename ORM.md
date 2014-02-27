@@ -275,7 +275,7 @@ User:all();
 ## Join
 
 Types:
-* `Model::join` - left join,
+* `Model::join` or `Model::leftJoin` - left join,
 * `Model::innerJoin` - inner join,
 * `Model::rightJoin` - right join.
 

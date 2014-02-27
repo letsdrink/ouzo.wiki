@@ -1,6 +1,15 @@
 FluentArray provides an interface for manipulating arrays in a chained fashion.
 It's inspired by FluentIterable from guava library.
  
+**Example**:
+```php
+        $result = FluentArray::from($users)
+            ->map(Functions::extractField('name'))
+            ->filter(Functions::notEmpty())
+            ->unique()
+            ->toArray();
+```
+
 
 # Methods
 ## from($array)

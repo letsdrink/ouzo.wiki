@@ -6,10 +6,15 @@ To initialize session use:
 Session::startSession();
 ```
 You don't need to call it if you use Ouzo Controllers - it is done automatically.
-## Getting session variables
+## Getting session variables by key
 To get variable from session use:
 ```php
 $value = Session:get('key');
+```
+## Getting all session variables
+To get all session variables use:
+```php
+$array = Session:all();
 ```
 ## Setting session variables
 To set variable in session use:

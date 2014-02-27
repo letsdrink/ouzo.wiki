@@ -30,6 +30,8 @@ Returns a FluentArray that contains array of values of the original FluentArray.
 ## flatten
 Returns a FluentArray that contains flattened array of the original FluentArray.
 
+##intersect($array)
+Returns a FluentArray that contains only elements of the original FluentArray that occur in the given $array.
 ## toMap($keyFunction, $valueFunction = null)
 This method creates associative array using key and value functions on array elements.
 If `$valueFunction` is not given the result will contain original elements as values.
@@ -51,11 +53,8 @@ Array
 )
 ```
 
-##intersect($array)
-Returns a FluentArray that contains only elements of the original FluentArray that occur in the given $array.
-
 ## toArray
 Returns elements of this FluentArray as php array.
 
 ## toJson
-Returns encodes FluentArray elements to json.
+Encodes FluentArray elements to json.

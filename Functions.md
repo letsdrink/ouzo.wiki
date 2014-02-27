@@ -36,6 +36,7 @@ $result = $fun($object);
 ```
 Returns: `'value'`.
 
+**Example2:**
 ```php
 $groupNames = Arrays::map($users, Functions::extractFieldRecursively('group->name'));
 ```

@@ -58,6 +58,33 @@ $this->assertRedirectsTo(usersPath());
 $this->assertRenderedContent()->startsWith('<html>')->matches('/bob\w+/');
 ```
 
+## Models tests
+Ouzo provides `DbTransactionalTestCase` class that takes care of transactions in tests.
+This class starts a new transaction before each test case and rolls it back afterwards.
+
+`ModelAssert` allows you to check if two model objects are equal.
+
+```php
+class UserTest extends DbTransactionalTestCase {
+    /**
+     * @test
+     */
+    public function shouldPersistUser()
+    {
+        //given
+        $user = new User(['name' => 'bob']);
+
+        //when
+        $user->insert();
+
+        //then
+        $storedUser = User::where(['name' => 'bob'])->fetch();
+        Assert::thatModel($storedUser)->hasSameAttributesAs($user);
+    }
+}
+```
+
+
 ## String assertions
 
 Sample usage:

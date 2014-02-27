@@ -79,11 +79,14 @@ class UserTest extends DbTransactionalTestCase {
 
         //then
         $storedUser = User::where(['name' => 'bob'])->fetch();
-        Assert::thatModel($storedUser)->hasSameAttributesAs($user);
+        Assert::thatModel($storedUser)->isEqualTo($user);
     }
 }
 ```
 
+* `Assert::thatModel($storedUser)->isEqualTo($user);` - Compares all attributes. If one model has loaded a relation and other has not, they are considered not equal. Attributes not listed in model's fields are also compared.
+
+* `Assert::thatModel($storedUser)->hasSameAttributesAs($user);` - Compares only attributes listed in Models fields.
 
 ## String assertions
 

@@ -74,7 +74,7 @@ Session::push('key1', 'key2', 'value');
 Session::remove('key1', 'key2');
 Session::has('key1', 'key2');
 ```
-You can specify as many keys as you want. Last argument in get, set and push is value.
+You can specify as many keys as you want. Last argument in get, set and push is the value.
 ## Asserts for testing session
 Assert class comes with a handy method to test your session content. Example:
 ```php

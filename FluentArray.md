@@ -9,7 +9,7 @@ $result = FluentArray::from($users)
              ->unique()
              ->toArray();
 ```
-
+Example above returns an array of non empty unique names of users.
 
 # Methods
 ### from($array)

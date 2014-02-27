@@ -24,7 +24,7 @@ Returns a FluentArray that applies $function to each key of this FluentArray.
 ## filter($predicate)
 Returns a FluentArray that contains only elements that satisfy a predicate.
 
-## filterByKeys
+## filterByKeys($predicate)
 Returns a FluentArray that contains only elements which keys that satisfy a predicate.
 
 ## unique
@@ -38,6 +38,9 @@ Returns a FluentArray that contains array of values of the original FluentArray.
 
 ## flatten
 Returns a FluentArray that contains flattened array of the original FluentArray.
+
+## reverse
+Returns a FluentArray that contains elements of the original FluentArray in reversed order.
 
 ##intersect($array)
 Returns a FluentArray that contains only elements of the original FluentArray that occur in the given $array.
@@ -67,3 +70,6 @@ Returns elements of this FluentArray as php array.
 
 ## toJson
 Encodes FluentArray elements to json.
+
+##firstOr($default)
+Returns the first element of this FluentArray or `$default` if FluentArray is empty.

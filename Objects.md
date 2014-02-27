@@ -18,7 +18,6 @@ Objects::toString(array('a', 1)); //=> ["a", 1]
 Objects::toString(array('key' => 'value1', 'key2' => 'value2'));
 //=> [<key> => "value1", <key2> => "value2"]
 
-
 $object = new stdClass();
 $object->field1 = 'field1';
 $object->field2 = 'field2';

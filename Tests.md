@@ -6,7 +6,7 @@ ControllerTestCase allows you to verify that:
 * controllers methods work as expected
 * views are rendered without errors
 
-```
+```php
 class UsersControllerTest extends ControllerTestCase
 {
     /**

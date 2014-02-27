@@ -449,3 +449,29 @@ $return = Arrays::keyExists($array, 'name');
 ```
 
 **Result:** `true`
+
+## Handling nested keys
+There is a bunch of methods that helps whenever array with nested keys is in place.
+
+### getNestedValue
+```php
+$array = ['1' => ['2' => ['3' => 'value']]];
+Arrays::getNestedValue($array, ['1', '2', '3']);
+```
+**Result:** `value`
+### setNestedValue
+```php
+$array = [];
+Arrays::setNestedValue($array, ['1', '2', '3'], 'value');
+```
+### hasNestedValue
+```php
+$array = ['1' => ['2' => ['3' => 'value']]];
+Arrays::hasNestedValue($array, ['1', '2']);
+```
+**Result:** `true`
+### removeNestedValue
+```php
+$array = ['1' => ['2' => ['3' => 'value']]];
+Arrays::removeNestedValue($array, ['1', '2']);
+```

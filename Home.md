@@ -17,6 +17,7 @@
 
 * [[Tests]]
     * [Controllers tests](Tests#wiki-controller-tests)
+    * [Models tests](Tests#wiki-models-tests)
     * [Assertions for arrays](Tests#wiki-array-assertions)
     * [Assertions for exceptions](Tests#wiki-exception-assertions)
     * [Assertions for strings](Tests#wiki-string-assertions)

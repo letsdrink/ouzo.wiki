@@ -68,7 +68,8 @@ $product->insertOrUpdate();
 You can update specific columns in records matching given criteria.
 
 ```php
-$affectedRows = User::where(array('name' => 'bob'))->update(array('name' => 'eric'));
+$affectedRows = User::where(array('name' => 'bob'))
+                     ->update(array('name' => 'eric'));
 ```
 
 Issued sql query:

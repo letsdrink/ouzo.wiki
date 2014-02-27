@@ -32,14 +32,15 @@ Returns a FluentArray that contains flattened array of the original FluentArray.
 
 ## toMap($keyFunction, $valueFunction = null)
 This method creates associative array using key and value functions on array elements.
+If `$valueFunction` is not given the result will contain original elements as values.
 
 ```php
 $array = range(1, 2);
-$map = FluentArray::from($array)->toMap($array, function ($elem) {
-     return $elem * 10;
-}, function ($elem) {
-     return $elem + 1;
-});
+$map = FluentArray::from($array)->toMap(function ($elem) {
+          return $elem * 10;
+       }, function ($elem) {
+            return $elem + 1;
+       });
 ```
 Result:
 ```

@@ -51,6 +51,11 @@ Array
 )
 ```
 
+##intersect($array)
+Returns a FluentArray that contains only elements of the original FluentArray that occur in the given $array.
 
 ## toArray
+Returns elements of this FluentArray as php array.
+
 ## toJson
+Returns encodes FluentArray elements to json.

@@ -27,6 +27,29 @@ Objects::toString($object);
 //=> stdClass {<field1> => "field1", <field2> => "field2"}
 ```
 
+## getValue
+Returns value of a field or default if the field does not exist or is null.
+
+**Parameters:** `$object`, `$field`, `$default = null`
+
+**Example:**
+```php
+$object = new stdClass();
+$object->field1 = 'value';
+
+$result = Objects::getValue($object, 'field1');
+```
+
+Returns: `'value'`
+
+```php
+$object = new stdClass();
+
+$result = Objects::getValue($object, 'field1', 'not found');
+```
+
+Returns: `'not found'`
+
 ## setValueRecursively
 Sets value of a nested field.
  

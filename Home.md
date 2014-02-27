@@ -12,11 +12,11 @@ Form builders:
 * [[ModelFormBuilder]]
 
 Utilities:
-* [[Arrays]]
+* [[Arrays]] - Helper functions for arrays.
 * [[FluentArray]] - interface for manipulating arrays in a chained fashion.
-* [[Strings]]
-* [[Objects]]
-* [[Functions]]
+* [[Strings]] - Helper functions `for strings.
+* [[Objects]]- Helper functions that can operate on any php object.
+* [[Functions]] - Static utility methods returning closures that can be used with Arrays and FluentArray.
 * [[Cache]] - general-purpose cache
 
 Tools:

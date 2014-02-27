@@ -27,6 +27,16 @@ Returns a function object that returns a value of the given nested field of its 
 
 **Example:**
 ```php
+$object = new stdClass();
+$object->field1 = new stdClass();
+$object->field1->field2 = 'value';
+
+$fun = Functions::extractFieldRecursively('field1->field2');
+$result = $fun($object);
+```
+Returns: `'value'`.
+
+```php
 $groupNames = Arrays::map($users, Functions::extractFieldRecursively('group->name'));
 ```
 It can also call functions:
@@ -36,7 +46,7 @@ $groupFullNames = Arrays::map($users, Functions::extractFieldRecursively('group-
 
 
 ## identity
-Returns a function object that always returns the given value.
+Returns a function object that always returns the argument.
 
 **Example:**
 ```php

@@ -284,10 +284,8 @@ Types:
 ### Relation definition
 As a first step relations have to be defined inside a Model class. Let's say there is User, which has one Product. User definition needs `hasOne` relation:
 ```php
-class User extends Model
-{
-    function __construct($attributes = array())
-    {
+class User extends Model {
+    function __construct($attributes = array()) {
         parent::__construct(array(
             'attributes' => $attributes,
             'hasOne' => array('product' => array(
@@ -305,7 +303,8 @@ User::join('product')->fetch();
 ```
 Query:
 ```sql
-SELECT users.*, products.* FROM users LEFT JOIN products ON products.user_id = users.id
+SELECT users.*, products.* FROM users 
+LEFT JOIN products ON products.user_id = users.id
 ```
 Product can be referred from User object:
 ```php
@@ -319,7 +318,9 @@ User::join('product')->where(array('products.name' => 'app'))->fetch();
 ```
 Query:
 ```sql
-SELECT users.*, products.* FROM users LEFT JOIN products ON products.user_id = users.id WHERE products.name = ? Params: ["app"]
+SELECT users.*, products.* FROM users 
+LEFT JOIN products ON products.user_id = users.id 
+WHERE products.name = ? Params: ["app"]
 ```
 ### Multiple joins / join chaining
 

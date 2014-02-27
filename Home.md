@@ -1,15 +1,23 @@
-Tutorials:
+###Tutorials:
 * [5 minutes tutorial](https://github.com/letsdrink/ouzo-app)
 * [[Skeleton-app-explained]]
 
-Documentation:
+###Documentation:
 * [[Routes]]
 * [[ORM]]
 * [[Tests]]
+
+Form builders:
+* [[FormHelper]]
+* [[ModelFormBuilder]]
+
+Utilities:
 * [[Arrays]]
 * [[FluentArray]]
 * [[Strings]]
+* [[Objects]]
+* [[Functions]]
 * [[Cache]] - general-purpose cache
-* [[FormHelper]]
-* [[ModelFormBuilder]]
+
+Tools:
 * [[Model Generator]] - console tool for creating Model classes for existing tables. 

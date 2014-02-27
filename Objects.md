@@ -46,6 +46,7 @@ will echo `'value'`.
 
 ## getValueRecursively
 Returns value of a nested field or default if the field does not exist.
+
 **Parameters:** `$object`, `$names`, `$default = null`
 
 **Example:**
@@ -59,7 +60,7 @@ $result = Objects::getValueRecursively($object, 'field1->field2');
 
 **Result:** `'value'`
 
-**Example:**
+**Example2:**
 ```php
 $object = new stdClass();
 $object->field1 = new stdClass();

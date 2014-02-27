@@ -1,15 +1,55 @@
-# Concept of the FluentArray
+FluentArray provides an interface for manipulating arrays in a chained fashion.
+It's inspired by FluentIterable from guava library.
+ 
 
 # Methods
-## from
-## map
-## mapKeys
-## filter
+## from($array)
+Returns a FluentArray that wraps the given array.
+
+## map($function)
+Returns a FluentArray that applies function to each element of this FluentArray.
+
+## mapKeys($function)
+Returns a FluentArray that applies $function to each key of this FluentArray.
+
+## filter($predicate)
+Returns a FluentArray that contains only elements that satisfy a predicate.
+
 ## filterByKeys
+Returns a FluentArray that contains only elements which keys that satisfy a predicate.
+
 ## unique
+Returns a FluentArray that contains unique elements.
+
 ## keys
+Returns a FluentArray that contains array of keys of the original FluentArray.
+
 ## values
+Returns a FluentArray that contains array of values of the original FluentArray.
+
 ## flatten
-## toMap
+Returns a FluentArray that contains flattened array of the original FluentArray.
+
+## toMap($keyFunction, $valueFunction = null)
+This method creates associative array using key and value functions on array elements.
+
+```php
+$array = range(1, 2);
+$map = FluentArray::from($array)->toMap($array, function ($elem) {
+     return $elem * 10;
+}, function ($elem) {
+     return $elem + 1;
+});
+```
+Result:
+```
+Array
+(
+    [10] => 2
+    [20] => 3
+)
+```
+
+
 ## toArray
 ## toJson

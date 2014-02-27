@@ -6,6 +6,10 @@
 * [[Routes]]
 * [[ORM]]
 * [[Tests]]
+    * [Controllers tests](Tests#wiki-controller-tests)
+    * [Assertions for arrays](Tests#wiki-array-assertions)
+    * [Assertions for exception](Tests#wiki-exception-assertions)
+    * [Mocking](Tests#wiki-mocking)
 
 Form builders:
 * [[FormHelper]]

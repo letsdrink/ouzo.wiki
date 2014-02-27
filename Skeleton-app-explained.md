@@ -1,5 +1,3 @@
-## Skeleton app explained
-
 Let's walk through the code and see how it works.
 
 ### Routes

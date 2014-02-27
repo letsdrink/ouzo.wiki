@@ -85,5 +85,5 @@ Session::set('key1', 'value1');
 // then
 Assert::thatSession()
       ->hasSize('2')
-      ->contains('key2' => 'value2'));
+      ->contains('key2' => 'value2');
 ```

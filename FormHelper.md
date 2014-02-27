@@ -1,3 +1,6 @@
+View helper methods for generating form markup.
+
+
 ## escapeText
 Convert special characters to HTML entities
 

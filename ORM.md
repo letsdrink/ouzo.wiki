@@ -210,6 +210,10 @@ User::join(Relation::inline(array(
 )))->fetchAll();
 ```
 
+### Cyclic relations
+Normally, it suffices to specify **class** and **foreignKey** parameters of a relation.
+However, if you models have cycles in relations (e.g. User can have a relation to itself) you have to specify **referencedColumn** as well (Ouzo is not able to get primary key name of associated models if there are cycles).
+
 # Query builder
 ## Where
 ### Single parameter

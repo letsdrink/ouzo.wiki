@@ -213,6 +213,26 @@ Normally, it suffices to specify **class** and **foreignKey** parameters of a re
 However, if your models have cycles in relations (e.g. User can have a relation to itself) you have to specify **referencedColumn** as well (Ouzo is not able to get primary key name of the associated model if there are cycles).
 
 # Query builder
+It's a fluent interface that allows you to programmatically build queries.
+
+Full-fledged example:
+
+```php
+$orders = Order::alias('o')
+            ->join('product->category', ['p', 'ct'])
+            ->innerJoin('customer', 'c')
+            ->where([
+                'o.tax'  => array(7, 22)
+                'p.name' => 'Reno',
+                'ct.name' => 'cars'])
+            ->with('customer->preferences')
+            ->offset(10)
+            ->limit(12)
+            ->order(['ct.name asc', 'p.name desc'])
+            ->fetchAll();
+```
+
+
 ## Where
 ### Single parameter
 Simplest way to filter records is to use where clause on Model class e.g.

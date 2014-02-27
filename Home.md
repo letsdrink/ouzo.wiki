@@ -13,7 +13,7 @@ Form builders:
 
 Utilities:
 * [[Arrays]]
-* [[FluentArray]]
+* [[FluentArray]] - interface for manipulating arrays in a chained fashion.
 * [[Strings]]
 * [[Objects]]
 * [[Functions]]

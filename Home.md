@@ -24,8 +24,8 @@
     * [Mocking](Tests#wiki-mocking)
 
 Form builders:
-* [[FormHelper]]
-* [[ModelFormBuilder]]
+* [[FormHelper]] - view helper methods for generating form markup
+* [[ModelFormBuilder]] - view helper methods for generating form markup for model objects
 
 Utilities:
 * [[Arrays]] - Helper functions for arrays.

@@ -7,7 +7,7 @@ Session::startSession();
 ```
 You don't need to call it if you use Ouzo Controllers - it is done automatically.
 ## Getting session variables by key
-To get variable from session use:
+To get a variable from session use:
 ```php
 $value = Session::get('key');
 ```
@@ -17,7 +17,7 @@ To get all session variables use:
 $array = Session::all();
 ```
 ## Setting session variables
-To set variable in session use:
+To set a variable in session use:
 ```php
 Session::set('key', 'value');
 ```
@@ -33,7 +33,7 @@ Set methods can be chained:
 Session::set('key', 'value')->set('another', 'value');
 ```
 ## Pushing session variables (arrays)
-To add element to an array stored in session use:
+To add an element to an array stored in session use:
 ```php
 Session::push('key', 'value1');
 Session::push('key', 'value2');
@@ -51,12 +51,12 @@ array(1) {
 }
 ```
 ## Removing session variables
-To remove variable from session use:
+To remove a variable from session use:
 ```php
 $value = Session:remove('key');
 ```
 ## Checking if session variables exist
-To check if variable exists in session use:
+To check if a variable exists in session use:
 ```php
 $value = Session:has('key');
 ```

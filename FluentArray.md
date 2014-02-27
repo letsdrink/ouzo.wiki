@@ -12,39 +12,39 @@ $result = FluentArray::from($users)
 
 
 # Methods
-## from($array)
+### from($array)
 Returns a FluentArray that wraps the given array.
 
-## map($function)
+### map($function)
 Returns a FluentArray that applies function to each element of this FluentArray.
 
-## mapKeys($function)
+### mapKeys($function)
 Returns a FluentArray that applies $function to each key of this FluentArray.
 
-## filter($predicate)
+### filter($predicate)
 Returns a FluentArray that contains only elements that satisfy a predicate.
 
-## filterByKeys($predicate)
+### filterByKeys($predicate)
 Returns a FluentArray that contains only elements which keys that satisfy a predicate.
 
-## unique
+### unique
 Returns a FluentArray that contains unique elements.
 
-## keys
+### keys
 Returns a FluentArray that contains array of keys of the original FluentArray.
 
-## values
+### values
 Returns a FluentArray that contains array of values of the original FluentArray.
 
-## flatten
+### flatten
 Returns a FluentArray that contains flattened array of the original FluentArray.
 
-## reverse
+### reverse
 Returns a FluentArray that contains elements of the original FluentArray in reversed order.
 
-##intersect($array)
+### intersect($array)
 Returns a FluentArray that contains only elements of the original FluentArray that occur in the given $array.
-## toMap($keyFunction, $valueFunction = null)
+### toMap($keyFunction, $valueFunction = null)
 This method creates associative array using key and value functions on array elements.
 If `$valueFunction` is not given the result will contain original elements as values.
 
@@ -65,11 +65,11 @@ Array
 )
 ```
 
-## toArray
+### toArray
 Returns elements of this FluentArray as php array.
 
-## toJson
+### toJson
 Encodes FluentArray elements to json.
 
-##firstOr($default)
+### firstOr($default)
 Returns the first element of this FluentArray or `$default` if FluentArray is empty.

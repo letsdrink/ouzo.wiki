@@ -48,7 +48,13 @@ class UsersControllerTest extends ControllerTestCase
 
 * `assertRenderedContent()` - returns StringAssert for rendered content.
 
+
+Sample usage:
 ```php
+$this->assertRenders('Users/index');
+
+$this->assertRedirectsTo(usersPath());
+
 $this->assertRenderedContent()->startsWith('<html>')->matches('/bob\w+/');
 ```
 

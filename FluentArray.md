@@ -3,11 +3,11 @@ It's inspired by FluentIterable from guava library.
  
 **Example**:
 ```php
-        $result = FluentArray::from($users)
-            ->map(Functions::extractField('name'))
-            ->filter(Functions::notEmpty())
-            ->unique()
-            ->toArray();
+$result = FluentArray::from($users)
+             ->map(Functions::extractField('name'))
+             ->filter(Functions::notEmpty())
+             ->unique()
+             ->toArray();
 ```
 
 

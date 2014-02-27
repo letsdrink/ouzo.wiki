@@ -100,7 +100,7 @@ Returns a function object (predicate) that returns true if its argument starts w
 **Parameters:** `$prefix`
 
 ## toString
-Returns a function object that calls `Objects::toString` on its arguments.
+Returns a function object that calls `Objects::toString` on its argument.
 
 ## compose
 Returns the composition of two functions.

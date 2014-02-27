@@ -1,9 +1,9 @@
 ###Tutorials:
 * [5 minutes tutorial](https://github.com/letsdrink/ouzo-app)
 * [[Skeleton-app-explained]]
-    * [model](Skeleton-app-explained#wiki-model)
-    * [view](Skeleton-app-explained#wiki-view)
-    * [controller](Skeleton-app-explained#wiki-controller)
+    * [Model](Skeleton-app-explained#wiki-model)
+    * [View](Skeleton-app-explained#wiki-view)
+    * [Controller](Skeleton-app-explained#wiki-controller)
 
 ###Documentation:
 * [[Routes]]

@@ -347,6 +347,32 @@ The following code will echo category's name without querying db:
 echo $order->product->category->name;
 ```
 
+### Aliasing
+```php
+$product = Product::alias('p')
+            ->join('category', 'c')
+            ->where(['p.name' => 'a', 'c.name' => 'phones'])
+            ->fetch();
+```
+
+```sql
+SELECT p.*, c.* 
+FROM products AS p 
+LEFT JOIN categories AS c ON c.id = p.category_id 
+WHERE p.name = 'a' and c.name = 'phones'
+```
+
+If you want to alias tables in nested join you can pass array of aliases as a second parameter of `join` method.
+```php
+$orders = Order::alias('o')
+            ->join('product->category', array('p', 'c'))
+            ->where([
+                'o.tax'  => 7
+                'p.name' => 'Reno',
+                'c.name' => 'cars'])
+            ->fetch();
+```
+
 ## With
 `ModelQueryBuilder::with` method instructs ouzo to fetch results with their relations.
 

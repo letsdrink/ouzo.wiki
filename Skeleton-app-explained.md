@@ -1,38 +1,3 @@
-# Creating the application
-We’re going to create a new Ouzo app called myproject.
-
-We will start with the default skeleton.
-
-Composer is required (http://getcomposer.org).
-
-`composer.phar create-project letsdrink/ouzo-app:dev-master myproject`
-
-This will create an Ouzo application called myproject in a directory called myproject.
-
-Now we have to update the configuration in `myproject/config/prod/config.php`
-
-We need to configure the application path (if you use composer it should be already there):
-`$config['global']['prefix_system'] = '/myproject';`
-
-and db connection (same for composer):
-
-```php
-$config['db']['dbname'] = 'myproject';
-$config['db']['user'] = 'ouzo';
-$config['db']['pass'] = 'password';
-$config['db']['driver'] = 'pgsql';
-$config['db']['host'] = '127.0.0.1';
-$config['db']['port'] = '5432';
-```
-
-Make sure that the db and user exist. Next, we have to prepare the db schema:
-`./db.sh db:migrate`
-
-This will run the default migration and create default tables.
-
-At this point, you can open [http://localhost/myproject](http://localhost/myproject) in your browser.
-You can click around and test sample user management.
-
 ## Skeleton app explained
 
 Let's walk through the code and see how it works.

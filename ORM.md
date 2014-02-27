@@ -146,16 +146,13 @@ echo $user->group->name;
 
 
 Ouzo supports 3 types of associations:
-#### Belongs to
-Expresses 1-1 relationship. It's specified by `belongsTo` parameter.
+* **Belongs to** - expresses 1-1 relationship. It's specified by `belongsTo` parameter.
 Use `belongsTo` in a class that contains the foreign key.
 
-#### Has one
-Expresses 1-1 relationship. It's specified by `hasOne` parameter.
+* **Has one** - expresses 1-1 relationship. It's specified by `hasOne` parameter.
 Use `hasOne` in a class that contains the key referenced by the foreign key.
 
-#### Has many
-Expresses One-to-many relationship. It's specified by `hasMany` parameter.
+* **Has many** - expresses One-to-many relationship. It's specified by `hasMany` parameter.
 
 Relations are defined by following parameters:
 * **class** - name of the associated class.

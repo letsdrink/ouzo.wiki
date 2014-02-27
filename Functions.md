@@ -104,6 +104,7 @@ Returns a function object that calls `Objects::toString` on its arguments.
 
 ## compose
 Returns the composition of two functions.
+
 Composition is defined as the function h such that h(a) == A(B(a)) for each a.
 **Parameters:** `$functionA`, `$functionB`
 

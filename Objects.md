@@ -12,6 +12,7 @@ If the given object implements `__toString` method it will be used.
 Objects::toString('string'); //=> "string"
 Objects::toString(null); //=> null
 Objects::toString(1); //=> 1
+Objects::toString(true); //=> true
 
 Objects::toString(array('a', 1)); //=> ["a", 1]
 
@@ -24,6 +25,41 @@ $object->field2 = 'field2';
 
 Objects::toString($object);
 //=> stdClass {<field1> => "field1", <field2> => "field2"}
+```
+
+## setValueRecursively
+Sets value of a nested field.
+ 
+**Parameters:** `$objec`t, `$names`, `$value`
+
+**Example:**
+```php
+$object = new stdClass();
+$object->field1 = new stdClass();
+Objects::setValueRecursively($object, 'field1->field2', 'value')
+```
+```php
+echo $object->field1->field2
+```
+will echo 'value'.
+
+
+
+
+
+
+
+
+
+
+
+## template
+Returns 
+**Parameters:** `$var`
+
+**Example:**
+```php
+
 ```
 
 **Result:** `true`

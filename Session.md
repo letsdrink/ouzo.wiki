@@ -65,10 +65,25 @@ To remove all variables from session just flush it:
 ```php
 Session:flush();
 ```
-
+## Nested keys
 All session handling methods (except of all and flush) supports nested keys e.g.
-Session::set('key1', 'key2', 'value');
+```php
 Session::get('key1', 'key2', 'value');
+Session::set('key1', 'key2', 'value');
 Session::push('key1', 'key2', 'value');
-Session::has('key1', 'key2');
 Session::remove('key1', 'key2');
+Session::has('key1', 'key2');
+```
+You can specify as many keys as you want. Last argument in get, set and push is value.
+## Asserts for testing session
+Assert class comes with a handy method to test your session content. Example:
+```php
+// when
+Session::set('key1', 'value1');
+       ->set('key2', 'value2');
+
+// then
+Assert::thatSession()
+      ->hasSize('2')
+      ->contains('key2' => 'value2'));
+```

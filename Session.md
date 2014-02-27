@@ -66,7 +66,7 @@ To remove all variables from session just flush it:
 Session:flush();
 ```
 ## Nested keys
-All session handling methods (except of all and flush) supports nested keys e.g.
+All session handling methods (except of all and flush) support nested keys e.g.
 ```php
 Session::get('key1', 'key2', 'value');
 Session::set('key1', 'key2', 'value');

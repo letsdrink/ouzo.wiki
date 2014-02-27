@@ -70,6 +70,9 @@ will echo `'value'`.
 ## getValueRecursively
 Returns value of a nested field or default if the field does not exist.
 
+The `$names` parameter can also contain method calls e.g.:
+`'field->method()->field'`
+
 **Parameters:** `$object`, `$names`, `$default = null`
 
 **Example:**
@@ -94,12 +97,4 @@ $result = Objects::getValueRecursively($object, 'field1->field2->field3', 'not f
 **Result:** `'not found'`
 
 
-## template
-Returns 
-**Parameters:** `$var`
-
-**Example:**
-```php
-
-```
 

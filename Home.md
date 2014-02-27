@@ -1,6 +1,6 @@
 Tutorials:
 * [5 minutes tutorial](https://github.com/letsdrink/ouzo-app)
-* [[https://github.com/letsdrink/ouzo/wiki/Skeleton-app-explained]]
+* [[Skeleton-app-explained]]
 
 Documentation:
 * [[Routes]]

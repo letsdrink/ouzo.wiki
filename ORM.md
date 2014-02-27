@@ -351,6 +351,10 @@ echo $order->product->category->name;
 ```
 
 ### Aliasing
+
+Normally if you want to reference a table in the query builder you have to use the table name.
+When you join multiple Models it may be cumbersome. That is when aliases come in handy.
+
 ```php
 $product = Product::alias('p')
             ->join('category', 'c')
@@ -373,7 +377,7 @@ $orders = Order::alias('o')
                 'o.tax'  => 7
                 'p.name' => 'Reno',
                 'c.name' => 'cars'])
-            ->fetch();
+            ->fetchAll();
 ```
 
 ## With

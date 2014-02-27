@@ -84,6 +84,7 @@ class UserTest extends DbTransactionalTestCase {
 }
 ```
 
+Model assertions: 
 * `Assert::thatModel($storedUser)->isEqualTo($user);` - Compares all attributes. If one model has loaded a relation and other has not, they are considered not equal. Attributes not listed in model's fields are also compared.
 
 * `Assert::thatModel($storedUser)->hasSameAttributesAs($user);` - Compares only attributes listed in Models fields.

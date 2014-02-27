@@ -215,7 +215,7 @@ However, if your models have cycles in relations (e.g. User can have a relation 
 # Query builder
 It's a fluent interface that allows you to programmatically build queries.
 
-Full-fledged example:
+Fully-fledged example:
 
 ```php
 $orders = Order::alias('o')

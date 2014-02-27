@@ -30,7 +30,7 @@ Objects::toString($object);
 ## setValueRecursively
 Sets value of a nested field.
  
-**Parameters:** `$objec`t, `$names`, `$value`
+**Parameters:** `$object`, `$names`, `$value`
 
 **Example:**
 ```php
@@ -41,16 +41,33 @@ Objects::setValueRecursively($object, 'field1->field2', 'value')
 ```php
 echo $object->field1->field2
 ```
-will echo 'value'.
+will echo `'value'`.
 
 
+## getValueRecursively
+Returns value of a nested field or default if the field does not exist.
+**Parameters:** `$object`, `$names`, `$default = null`
 
+**Example:**
+```php
+$object = new stdClass();
+$object->field1 = new stdClass();
+$object->field1->field2 = 'value';
 
+$result = Objects::getValueRecursively($object, 'field1->field2');
+```
 
+**Result:** `'value'`
 
+**Example:**
+```php
+$object = new stdClass();
+$object->field1 = new stdClass();
 
+$result = Objects::getValueRecursively($object, 'field1->field2->field3', 'not found');
+```
 
-
+**Result:** `'not found'`
 
 
 ## template
@@ -62,4 +79,3 @@ Returns
 
 ```
 
-**Result:** `true`

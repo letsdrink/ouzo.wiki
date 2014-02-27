@@ -1,3 +1,5 @@
+Helper functions that can operate on arrays.
+
 ## all
 Returns true if every element in array satisfies the predicate.
 

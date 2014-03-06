@@ -127,12 +127,12 @@ $object2 = new stdClass();
 $object2->prop = 2;
 
 $array = array($object1, $object2);
-Assert::thatArray($array)->onProperty('prop'))->contains(1, 2);
+Assert::thatArray($array)->onProperty('prop')->contains(1, 2);
 ```
 
 Using onMethod:
 ```php
-Assert::thatArray($users)->onMethod('getAge'))->contains(35, 24);
+Assert::thatArray($users)->onMethod('getAge')->contains(35, 24);
 ```
 
 ## Exception assertions

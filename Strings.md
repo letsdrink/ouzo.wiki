@@ -139,3 +139,16 @@ $escaped = Strings::escapeNewLines($string);
 ```
 
 **Result:** `My name is &lt;strong&gt;Reek&lt;/strong&gt; <br />\nit rhymes with leek`
+
+
+## trimToNull
+Removes control characters from both ends of this string returning null if the string is empty ("") after the trim or if it is null.
+
+**Parameters:** `$string`
+
+**Example:**
+```php
+$result = Strings::trimToNull('  ');
+```
+
+**Result:** `null`

@@ -40,4 +40,5 @@ Tools:
 * [[Model Generator]] - console tool for creating Model classes for existing tables. 
 
 Phpstorm plugins:
+
 You can use https://github.com/pbyrne84/DynamicReturnTypePlugin and copy [dynamicReturnTypeMeta.json](https://github.com/letsdrink/ouzo/blob/master/dynamicReturnTypeMeta.json) to your project root.

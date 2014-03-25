@@ -150,9 +150,9 @@ CatchException::assertThat()->isInstanceOf("FooException");
 ```
 
 Available assertions:
-* `isInstanceOf($exception)`
-* `isEqualTo($exception)`
-* `notCaught()`
+* isInstanceOf($exception)
+* isEqualTo($exception)
+* notCaught()
 
 
 

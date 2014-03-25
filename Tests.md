@@ -219,3 +219,10 @@ Mock::verify($mock)->method(1, Mock::any(), "foo");
 ```php
 Mock::verify($mock)->method(Mock::anyArgList());
 ```
+
+You can stub multiple calls in one call to thenReturn:
+```php
+$mock = Mock::mock();
+Mock::when($mock)->method(1)->thenReturn('result1', 'result2');
+Mock::when($mock)->method()->thenThrow(new Exception('1'), new Exception('2'));
+```

@@ -109,3 +109,39 @@ Composition is defined as the function h such that h(a) == A(B(a)) for each a.
 
 **Parameters:** `$functionA`, `$functionB`
 
+## extract
+Fluent builder for a callable that extracts a value from its argument.
+
+**Parameters:** `$type` - optional type hint for PhpStorm dynamicReturnType plugin.
+
+Let's assume that you have a User class that has a list of addresses. Each address has a type (like: home, invoice etc.) and User has getAddress($type) method.
+
+Now, let's write a code that given a list of users, returns a lists of cities from users' home address.
+```php
+$cities = Arrays::map($users, function($user) {
+  return $user>getAddress('home')->city;
+});
+```
+It gets more complicated when some users don't have home address:
+```php
+$cities = Arrays::map($users, function($user) {
+  $address = $user>getAddress('home');
+  return $address? $address->city : null;
+});
+```
+
+We can write it in one line using Functions::extract:
+
+```php
+$cities = Arrays::map($users, Functions::extract()->getAddress('home')->street);
+```
+
+Additionally , if you use PhpStorm dynamicReturnType plugin you can pass type as the first argument.
+```php
+$cities = Arrays::map($users, Functions::extract('User')->getAddress('home')->street);
+```
+
+```php
+$cities = Arrays::map($users, Functions::extract('User')->...
+//ctrl+space will show you all methods/properties of the User class
+```

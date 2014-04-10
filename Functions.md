@@ -133,12 +133,12 @@ $cities = Arrays::map($users, function($user) {
 We can write it in one line using Functions::extract:
 
 ```php
-$cities=Arrays::map($users, Functions::extract()->getAddress('home')->street);
+$cities=Arrays::map($users, Functions::extract()->getAddress('home')->city);
 ```
 
 Additionally, if you use PhpStorm dynamicReturnType plugin you can pass type as the first argument of Functions::extract.
 ```php
-Arrays::map($users, Functions::extract('User')->getAddress('home')->street);
+Arrays::map($users, Functions::extract('User')->getAddress('home')->city);
 ```
 
 ```php

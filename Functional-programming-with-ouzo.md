@@ -21,4 +21,5 @@ $cities = FluentArray::from($users)
 ```
 
 [FluentArray](FluentArray)
-[Functions::extract](Functions)
+
+[Functions::extract](Functions#extract)

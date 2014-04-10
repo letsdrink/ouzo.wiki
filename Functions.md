@@ -116,7 +116,7 @@ Fluent builder for a callable that extracts a value from its argument.
 
 Let's assume that you have a User class that has a list of addresses. Each address has a type (like: home, invoice etc.) and User has getAddress($type) method.
 
-Now, let's write a code that given a list of users, returns a lists of cities from users' home address.
+Now, let's write a code that given a list of users, returns a lists of cities from users' home addresses.
 ```php
 $cities = Arrays::map($users, function($user) {
   return $user>getAddress('home')->city;

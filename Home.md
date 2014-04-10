@@ -36,6 +36,8 @@ Utilities:
 * [[Cache]] - general-purpose cache
 * [[Session]] - HTTP session handling
 
+[Functional programming with ouzo](Functional_programming)
+
 Tools:
 * [[Model Generator]] - console tool for creating Model classes for existing tables. 
 

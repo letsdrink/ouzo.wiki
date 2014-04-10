@@ -13,7 +13,7 @@ $cities = array_unique(array_filter(array_map(function($user) {
 
 Ouzo:
 ```php
-$result = FluentArray::from($users)
+$cities = FluentArray::from($users)
              ->map(Functions::extract()->getAddress('home')->city)
              ->filter(Functions::notEmpty())
              ->unique()

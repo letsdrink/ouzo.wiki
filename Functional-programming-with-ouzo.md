@@ -19,3 +19,6 @@ $cities = FluentArray::from($users)
              ->unique()
              ->toArray();
 ```
+
+[FluentArray](FluentArray)
+[Functions::extract](Functions)

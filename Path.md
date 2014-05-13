@@ -9,7 +9,9 @@ excessive separators.
 **Example:**
 ```php
 echo Path::join('/disk', 'my/dir', 'file.txt');
-
+```
+Result:
+```
 /disk/my/dir/file.txt
 ``` 
 ## joinWithTemp
@@ -20,7 +22,9 @@ temporary directory path at the beginning.
 **Example:**
 ```php
 echo Path::joinWithTemp('/disk', 'my/dir', 'file.txt');
-
+```
+Result:
+```
 /tmp/disk/my/dir/file.txt
 ```
 ## normalize
@@ -31,6 +35,8 @@ to parent directories (i.e. "..") and removing double slashes.
 **Example:**
 ```php
 echo Path::normalize('/disk/..//photo.jpg');
-
+```
+Result:
+```
 /photo.jpg
 ```

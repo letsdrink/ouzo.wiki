@@ -7,7 +7,7 @@ If there's no object for the given key and $functions is passed, $function resul
 **Parameters:** `$key`, `$function` (optional)
 
 **Example:**
-```
+```php
 $countries = Cache::get("countries", function() {
     //expensive computation that returns a list of countries
     return Country:all();
@@ -30,7 +30,7 @@ Caches the result of the given closure using filename:line as a key.
 **Parameters:** `$function`
 
 **Example:**
-```
+```php
 $countries = Cache::memoize(function() {
     //expensive computation that returns a list of countries
     return Country:all();

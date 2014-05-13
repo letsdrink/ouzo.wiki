@@ -7,7 +7,7 @@ specific directory separator. It ignores empty arguments and
 excessive separators.
 
 **Example:**
-```
+```php
 echo Path::join('/disk', 'my/dir', 'file.txt');
 
 /disk/my/dir/file.txt
@@ -18,7 +18,7 @@ Similar to Path::join, but additionaly it adds system specific
 temporary directory path at the beginning.
 
 **Example:**
-```
+```php
 echo Path::joinWithTemp('/disk', 'my/dir', 'file.txt');
 
 /tmp/disk/my/dir/file.txt
@@ -29,7 +29,7 @@ It normalizes given path by removing unncessary references
 to parent directories (i.e. "..") and removing double slashes.
 
 **Example:**
-```
+```php
 echo Path::normalize('/disk/..//photo.jpg');
 
 /photo.jpg

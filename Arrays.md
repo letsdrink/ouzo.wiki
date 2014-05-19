@@ -459,18 +459,27 @@ $array = ['1' => ['2' => ['3' => 'value']]];
 Arrays::getNestedValue($array, ['1', '2', '3']);
 ```
 **Result:** `value`
+
 ### setNestedValue
 ```php
 $array = [];
 Arrays::setNestedValue($array, ['1', '2', '3'], 'value');
 ```
+
 ### hasNestedValue
+Deprecated. User **hasNestedKey**.
+
+### hasNestedKey
 ```php
 $array = ['1' => ['2' => ['3' => 'value']]];
 Arrays::hasNestedValue($array, ['1', '2']);
 ```
 **Result:** `true`
+
 ### removeNestedValue
+Deprecated. User **removeNestedKey**.
+
+### removeNestedKey
 ```php
 $array = ['1' => ['2' => ['3' => 'value']]];
 Arrays::removeNestedValue($array, ['1', '2']);

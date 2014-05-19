@@ -472,7 +472,7 @@ Deprecated. Use **hasNestedKey**.
 ### hasNestedKey
 ```php
 $array = ['1' => ['2' => ['3' => 'value']]];
-Arrays::hasNestedValue($array, ['1', '2']);
+Arrays::hasNestedKey($array, ['1', '2']);
 ```
 **Result:** `true`
 
@@ -482,5 +482,5 @@ Deprecated. Use **removeNestedKey**.
 ### removeNestedKey
 ```php
 $array = ['1' => ['2' => ['3' => 'value']]];
-Arrays::removeNestedValue($array, ['1', '2']);
+Arrays::removeNestedKey($array, ['1', '2']);
 ```

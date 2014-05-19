@@ -467,7 +467,7 @@ Arrays::setNestedValue($array, ['1', '2', '3'], 'value');
 ```
 
 ### hasNestedValue
-Deprecated. User **hasNestedKey**.
+Deprecated. Use **hasNestedKey**.
 
 ### hasNestedKey
 ```php
@@ -477,7 +477,7 @@ Arrays::hasNestedValue($array, ['1', '2']);
 **Result:** `true`
 
 ### removeNestedValue
-Deprecated. User **removeNestedKey**.
+Deprecated. Use **removeNestedKey**.
 
 ### removeNestedKey
 ```php

@@ -212,6 +212,31 @@ User::join(Relation::inline(array(
 Normally, it suffices to specify **class** and **foreignKey** parameters of a relation.
 However, if your models have cycles in relations (e.g. User can have a relation to itself) you have to specify **referencedColumn** as well (Ouzo is not able to get primary key name of the associated model if there are cycles).
 
+### Conditions in relations
+If you want to customize your relation you can use **conditions** mechanism. For example, to add a condition use string or array:
+
+```php
+'hasOne' => array(
+	'product_named_billy' => array(
+		'class' => 'Test\Product',
+		'foreignKey' => 'id_category',
+		'conditions' => "products.name = 'billy'"
+	)
+)
+```
+
+however you can use closure to:
+
+```php
+'products_ending_with_b_or_y' => array(
+	'class' => 'Test\Product',
+	'foreignKey' => 'id_category',
+	'conditions' => function () {
+		return new WhereClause("products.name LIKE ? OR products.name LIKE ?", array('%b', '%y'));
+	}
+),
+```
+
 # Query builder
 It's a fluent interface that allows you to programmatically build queries.
 

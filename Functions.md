@@ -147,7 +147,9 @@ $cities = Arrays::map($users, Functions::extract('User')->...
 ```
 
 ## extractExpression
+
 **Parameters:** `$expression`
+
 Returns a function object that returns a result of the expression evaluated for its argument.
 It's a more efficient equivalent of extractField and extractFieldRecursively (it examines the given expression and returns the most suitable function).
 

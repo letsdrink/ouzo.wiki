@@ -145,3 +145,5 @@ Arrays::map($users, Functions::extract('User')->getAddress('home')->city);
 $cities = Arrays::map($users, Functions::extract('User')->...
 //ctrl+space will show you all methods/properties of the User class
 ```
+
+## extractExpression

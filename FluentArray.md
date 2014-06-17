@@ -65,6 +65,27 @@ Array
 )
 ```
 
+### uniqueBy($expression)
+Removes duplicate values from an array. It uses the given expression to extract value that is compared.
+
+```php
+$a = new stdClass();
+$a->name = 'bob';
+
+$b = new stdClass();
+$b->name = 'bob';
+
+$array = array($a, $b);
+$result = FluentArray::from($array)->uniqueBy('name')->toArray();
+```
+Result:
+```
+Array
+(
+    [0] => $b
+)
+```
+
 ### toArray
 Returns elements of this FluentArray as php array.
 

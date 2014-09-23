@@ -44,5 +44,5 @@ Tools:
 
 
 ###Phpstorm plugins:
-
-You can use https://github.com/pbyrne84/DynamicReturnTypePlugin and copy [dynamicReturnTypeMeta.json](https://github.com/letsdrink/ouzo/blob/master/dynamicReturnTypeMeta.json) to your project root.
+ * [Ouzo framework plugin](http://plugins.jetbrains.com/plugin/7565?pr=)
+ * [DynamicReturnTypePlugin](https://github.com/pbyrne84/DynamicReturnTypePlugin) copy [dynamicReturnTypeMeta.json ](https://github.com/letsdrink/ouzo/blob/master/dynamicReturnTypeMeta.json) to your project root.

@@ -33,7 +33,7 @@ Caches the result of the given closure using filename:line as a key.
 ```php
 $countries = Cache::memoize(function() {
     //expensive computation that returns a list of countries
-    return Country:all();
+    return Country::all();
 })
 ```
 

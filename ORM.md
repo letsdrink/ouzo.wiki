@@ -533,3 +533,30 @@ SELECT users.* FROM users ORDER BY login asc, id desc
 
 #Transactions
 
+You can control transactions manually:
+```php
+Db::getInstance()->beginTransaction();
+try {
+    Db::getInstance()->commitTransaction();
+    //do something
+} catch (Exception $e) {
+    Db::getInstance()->rollbackTransaction();
+}
+```
+
+You can run a callable object in a transaction:
+```php
+$result = Db::getInstance()->runInTransaction(function() {
+   //do something
+   return $result;
+});
+```
+
+You can also proxy an object so that all methods become transactional:
+
+```php
+$user = new User(['name' => 'bob']);
+$transactionalUser = Db::transactional($user);
+
+$transactionalUser->save(); //runs in a transaction
+```

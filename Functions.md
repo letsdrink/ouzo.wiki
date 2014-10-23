@@ -53,7 +53,7 @@ Returns a function object that always returns the argument.
 ```php
 $fun = Functions::identity()
 $result = $fun('bob');
-;
+
 ```
 Returns `bob`.
 
@@ -64,7 +64,7 @@ Creates a function that returns value for any input.
 ```php
 $fun = Functions::constant('john')
 $result = $fun('bob');
-;
+
 ```
 Returns `john`.
 

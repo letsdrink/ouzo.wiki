@@ -57,8 +57,9 @@ $result = $fun('bob');
 ```
 Returns `bob`.
 
-## constant
+## constant($value)
 Creates a function that returns value for any input.
+
 **Example:**
 ```php
 $fun = Functions::constant('john')

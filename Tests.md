@@ -226,3 +226,10 @@ $mock = Mock::mock();
 Mock::when($mock)->method(1)->thenReturn('result1', 'result2');
 Mock::when($mock)->method()->thenThrow(new Exception('1'), new Exception('2'));
 ```
+
+You can stub a method to return value calculated by a callback function:
+```php
+Mock::when($mock)->method(Mock::any())->thenAnswer(function (MethodCall $methodCall) {
+  return $methodCall->name . ' ' . Arrays::first($methodCall->arguments);
+});
+```

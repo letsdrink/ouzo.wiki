@@ -68,6 +68,17 @@ $result = $fun('bob');
 ```
 Returns `john`.
 
+## throwException(Exception $exception)
+Creates a function that throws $exception
+
+**Example:**
+```php
+$fun = Functions::throwException(new Exception('error'))
+$result = $fun('bob');
+
+```
+Throws `Exception('error')`.
+
 ## trim
 Returns a function object that trims its arguments.
 

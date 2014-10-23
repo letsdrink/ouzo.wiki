@@ -57,6 +57,16 @@ $result = $fun('bob');
 ```
 Returns `bob`.
 
+## constant
+Creates a function that returns value for any input.
+**Example:**
+```php
+$fun = Functions::constant('john')
+$result = $fun('bob');
+;
+```
+Returns `john`.
+
 ## trim
 Returns a function object that trims its arguments.
 

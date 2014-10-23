@@ -69,7 +69,7 @@ $result = $fun('bob');
 Returns `john`.
 
 ## throwException(Exception $exception)
-Creates a function that throws $exception
+Creates a function that throws $exception for any input.
 
 **Example:**
 ```php

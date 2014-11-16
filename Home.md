@@ -36,6 +36,7 @@ Utilities:
 * [[Cache]] - General-purpose cache.
 * [[Session]] - HTTP session handling.
 * [[Path]] - Helper functions for path operations. 
+* [[I18n]] - Localizations and translations.
 
 [Functional programming with ouzo](Functional-programming-with-ouzo)
 

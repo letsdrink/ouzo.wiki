@@ -453,7 +453,7 @@ $return = Arrays::keyExists($array, 'name');
 ## count
 Returns the number of elements for which the predicate returns true.
 
-**Parameters:** `array $elements`, $predicate
+**Parameters:** `array $elements`, `$predicate`
 
 **Example:**
 ```php

@@ -450,6 +450,21 @@ $return = Arrays::keyExists($array, 'name');
 
 **Result:** `true`
 
+## count
+Returns the number of elements for which the predicate returns true.
+
+**Parameters:** `array $elements`, $predicate
+
+**Example:**
+```php
+$array = array(1, 2, 3);
+$count = Arrays::count($array, function ($element) {
+   return $element < 3;
+});
+```
+
+**Result:** 2
+
 ## Handling nested keys
 There is a bunch of methods that helps whenever array with nested keys is in place.
 

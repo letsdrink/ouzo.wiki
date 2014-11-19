@@ -93,8 +93,8 @@ Now if you create model object this defined fields will be returning default val
 
 ```php
 $modelWithDefaults = new ModelWithDefaults();
-echo $modelWithDefaults->description // no desc
-echo $modelWithDefaults->name // no name
+echo $modelWithDefaults->description; // no desc
+echo $modelWithDefaults->name; // no name
 ```
 
 ## Validation

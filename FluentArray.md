@@ -94,3 +94,34 @@ Encodes FluentArray elements to json.
 
 ### firstOr($default)
 Returns the first element of this FluentArray or `$default` if FluentArray is empty.
+
+### skip($number)
+Returns a FluentArray that skips its first $number elements.
+
+```php
+$array = array(1, 2, 3);
+$result = FluentArray::from($array)->skip(2)->toArray();
+```
+Result:
+```
+Array
+(
+    [0] => 3
+)
+```
+
+### limit($number)
+Returns a FluentArray with the first $number elements of this FluentArray.
+
+```php
+$array = array(1, 2, 3);
+$result = FluentArray::from($array)->limi(2)->toArray();
+```
+Result:
+```
+Array
+(
+    [0] => 1,
+    [1] => 2,
+)
+```

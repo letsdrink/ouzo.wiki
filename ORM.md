@@ -76,6 +76,27 @@ Issued sql query:
 ```sql
 UPDATE users set name = ? WHERE name = ? Params: ['eric', 'bob']
 ```
+
+## Default field values
+You can define default values for fields in two ways - using **string** or **anonymous function**.
+
+```php
+[
+    'description' => 'no desc',
+    'name' => function() {
+        return 'no name';
+    }
+]
+```
+
+Now if you create model object this defined fields will be returning default values.
+
+```php
+$modelWithDefaults = new ModelWithDefaults();
+echo $modelWithDefaults->description // no desc
+echo $modelWithDefaults->name // no name
+```
+
 ## Validation
 You can validate the state of objects with `Model::validate` method.
 Just override it in you model and implement all necessary checks.

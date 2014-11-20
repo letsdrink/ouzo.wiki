@@ -306,6 +306,30 @@ Alternative syntax:
 ```php
 User::where('login = ? AND password = ?', array('ouzo', 'abc'))->fetch();
 ```
+
+### Restrictions
+You can specify restriction mechanism to build where conditions. Usage:
+
+```php
+Product::where(array('name' => Restrictions::like('te%')))->fetch()
+```
+
+Supported restrictions:
+
+* **between**
+
+`['count' => Restrictions::between(1, 3)]` produces
+```sql
+SELECT * FROM table WHERE (count >= ? AND count <= ?) Params: [1, 3]
+```
+
+* **equalTo**
+
+`['name' => Restrictions::equalTo('some name')` produces
+```sql
+SELECT * FROM table WHERE name = ? Params: ["some name"]
+```
+
 ### Parameters chaining
 Where clauses can be chained e.g.
 ```php

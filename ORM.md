@@ -89,7 +89,7 @@ You can define default values for fields in two ways - using **string** or **ano
 ]
 ```
 
-Now if you create model object this defined fields will be returning default values.
+Now if you create a new model object these fields will be set to their default values.
 
 ```php
 $modelWithDefaults = new ModelWithDefaults();

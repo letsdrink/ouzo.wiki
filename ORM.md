@@ -325,9 +325,51 @@ SELECT * FROM table WHERE (count >= ? AND count <= ?) Params: [1, 3]
 
 * **equalTo**
 
-`['name' => Restrictions::equalTo('some name')` produces
+`['name' => Restrictions::equalTo('some name')]` produces
 ```sql
 SELECT * FROM table WHERE name = ? Params: ["some name"]
+```
+
+* **notEqualTo**
+
+`['name' => Restrictions::notEqualTo('some name')]` produces
+```sql
+SELECT * FROM table WHERE name <> ? Params: ["some name"]
+```
+
+* **greaterOrEqualTo**
+
+`['count' => Restrictions::greaterOrEqualTo(3)]` produces
+```sql
+SELECT * FROM table WHERE count >= ? Params: [3]
+```
+
+* **greaterThan**
+
+`['count' => Restrictions::greaterThan(3)]` produces
+```sql
+SELECT * FROM table WHERE count > ? Params: [3]
+```
+
+* **lessOrEqualTo**
+
+`['count' => Restrictions::lessOrEqualTo(3)]` produces
+```sql
+SELECT * FROM table WHERE count <= ? Params: [3]
+```
+
+* **lessThan**
+
+`['count' => Restrictions::lessThan(3)]` produces
+```sql
+SELECT * FROM table WHERE count < ? Params: [3]
+```
+
+* **like**
+
+`['name' => Restrictions::like("some%")]` produces
+```sql
+SELECT * FROM table WHERE name LIKE ? Params: ["some%"]
 ```
 
 ### Parameters chaining

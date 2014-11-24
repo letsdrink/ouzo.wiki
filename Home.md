@@ -40,7 +40,7 @@ Utilities:
 
 Other topics
 * [Functional programming with ouzo](Functional-programming-with-ouzo)
-* [[Autoloading Classes]]
+* [[Autoloading classes]]
 
 Tools:
 * [[Model Generator]] - console tool for creating Model classes for existing tables. 

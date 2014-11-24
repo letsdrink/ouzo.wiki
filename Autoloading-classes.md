@@ -1,4 +1,4 @@
-Ouzo is compliant with PSR-4 specification. By default newly created project will have PSR-4 structure as well. However, you can use class loading method: PSR-4, PSR-0, classmap or whatever.
+Ouzo is compliant with PSR-4 specification. By default newly created project derived from ouzo-app will have PSR-4 structure as well. However, you can use any class loading method: PSR-4, PSR-0, classmap or whatever.
 
 There are two types of classes which Ouzo is expecting to be in specific locations:
 * Controllers - under \Application\Controller

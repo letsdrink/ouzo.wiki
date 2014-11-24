@@ -1,0 +1,13 @@
+Ouzo is compliant with PSR-4 specification. By default newly created project will have PSR-4 structure as well. However, you can use class loading method: PSR-4, PSR-0, classmap or whatever.
+
+There are two types of classes which Ouzo is expecting to be in specific locations:
+* Controllers - under \Application\Controller
+* Models - under \Application\Model
+
+### Changing the defaults
+
+If you wish to change the defaults, it can be done easily with configuration settings:
+```php
+$config['autoload']['namespace']['controller'] = '\\My\\New\\Controller\\Path';
+$config['autoload']['namespace']['model'] = '\\My\\New\\Model\\Path';
+```

@@ -306,6 +306,47 @@ Array
 
 )
 ```
+## sort
+Returns a new array with is sorted according to comparator given.
+
+The comparator function must return an integer less than, equal to, or greater than zero if the first argument is considered to be respectively less than, equal to, or greater than the second.
+To obtain comparator one may use `Comparator` class (for instance `Comparator::natural()` for ordering according to comparison operators).
+
+**Parameters:** `array $array`, `$comparator`
+
+**Example:**
+```php
+ class Foo
+ {
+      private $value;
+      function __construct($value)
+      {
+          $this->value = $value;
+      }
+      public function getValue()
+      {
+          return $this->value;
+      }
+ }
+$values = array(new Foo(1), new Foo(3), new Foo(2));
+$sorted = Arrays::sort($values, Comparator::compareBy('getValue()'));
+```
+
+**Result:**
+```
+Array
+(
+     [0] =>  class Foo (1) {
+                 private $value => int(1)
+             }
+     [1] =>  class Foo (1) {
+                 private $value => int(2)
+             }
+     [2] =>  class Foo (1) {
+                 private $value => int(3)
+             }
+)
+```
 
 ## mapKeys
 This method maps array keys using the function.

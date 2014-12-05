@@ -307,10 +307,11 @@ Array
 )
 ```
 ## sort
-Returns a new array with is sorted according to comparator given.
+Returns a new array with is sorted using given comparator.
 
 The comparator function must return an integer less than, equal to, or greater than zero if the first argument is considered to be respectively less than, equal to, or greater than the second.
-To obtain comparator one may use `Comparator` class (for instance `Comparator::natural()` for ordering according to comparison operators).
+
+To obtain comparator one may use `Comparator` class (for instance `Comparator::natural()` which yields ordering using comparison operators).
 
 **Parameters:** `array $array`, `$comparator`
 

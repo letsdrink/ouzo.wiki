@@ -9,7 +9,7 @@ There are three types of classes which Ouzo is expecting to be in specific locat
 
 If you wish to change the defaults, it can be done easily with configuration settings:
 ```php
-$config['autoload']['namespace']['controller'] = '\\My\\New\\Controller';
-$config['autoload']['namespace']['model'] = '\\My\\New\\Model';
-$config['autoload']['namespace']['widget'] = '\\My\\New\\Widget';
+$config['namespace']['controller'] = '\\My\\New\\Controller';
+$config['namespace']['model'] = '\\My\\New\\Model';
+$config['namespace']['widget'] = '\\My\\New\\Widget';
 ```

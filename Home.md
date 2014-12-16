@@ -33,6 +33,7 @@ Utilities:
 * [[Strings]] - Helper functions for strings.
 * [[Objects]]- Helper functions that can operate on any PHP object.
 * [[Functions]] - Static utility methods returning closures that can be used with Arrays and FluentArray.
+* [[FluentFunctions]] - Fluent utility for composing functions.
 * [[Cache]] - General-purpose cache.
 * [[Session]] - HTTP session handling.
 * [[Path]] - Helper functions for path operations. 

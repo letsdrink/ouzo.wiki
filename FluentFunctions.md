@@ -12,5 +12,5 @@ $function = FluentFunctions::extractField('name')
 
 $product = new Product(array('name' => 'super phone'));
 
-$result = Functions::call($function, ); //=> '*** extra phone! ***'
+$result = Functions::call($function, $product); //=> '*** extra phone! ***'
 ```

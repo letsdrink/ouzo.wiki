@@ -1,6 +1,7 @@
 Methods in FluentFunctions return instance of FluentFunction that contains all functions from [[Functions]].
 
-Example:
+### Example:
+
 Create a function that extracts field 'name' form the given argument, then removes prefix 'super', adds ' extra' at the beginning, appends '! ' and surrounds result with "***".
 ```php
 $function = FluentFunctions::extractField('name')

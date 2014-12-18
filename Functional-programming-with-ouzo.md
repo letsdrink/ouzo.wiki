@@ -29,7 +29,8 @@ $cities = FluentArray::from($users)
 Class FluentFunctions allows you to easily compose functions from Functions.
 
 ```php
-$usersWithSurnameStartingWithB = Arrays::filter($users, FluentFunctions::extractField('surname')->startsWith('B'));
+$usersWithSurnameStartingWithB = 
+      Arrays::filter($users, FluentFunctions::extractField('surname')->startsWith('B'));
 ```
 is equivalent of:
 

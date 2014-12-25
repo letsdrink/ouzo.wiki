@@ -1,1 +1,1 @@
-Documentation has been moved to: (http://ouzo.readthedocs.org).
+Documentation has been moved to: http://ouzo.readthedocs.org

@@ -9,4 +9,5 @@ Task list:
 - [ ] Add Serializable interface to Model [#203](https://github.com/letsdrink/ouzo/issues/203)
 - [ ] Improve routes performance [#210](https://github.com/letsdrink/ouzo/issues/210)
 - [ ] Model::where error handling [#196](https://github.com/letsdrink/ouzo/issues/196)
+- [ ] Add command auto loader [#118](https://github.com/letsdrink/ouzo/issues/118)
 - [ ] Update ouzo-app to latest version

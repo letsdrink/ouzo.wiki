@@ -5,8 +5,8 @@ Task list:
 - [ ] Add missing PHPDOC for parameters
 - [ ] Drop PHP 5.x support: change array syntax
 - [ ] Fix Logger when using multiple "instances" [#224](https://github.com/letsdrink/ouzo/issues/224)
+- [ ] Make Logger PSR-3 compatible[#137](https://github.com/letsdrink/ouzo/issues/137)
 - [ ] Add Serializable interface to Model [#203](https://github.com/letsdrink/ouzo/issues/203)
 - [ ] Improve routes performance [#210](https://github.com/letsdrink/ouzo/issues/210)
 - [ ] Model::where error handling [#196](https://github.com/letsdrink/ouzo/issues/196)
-- [ ] Refactor Mock
 - [ ] Update ouzo-app to latest version

@@ -1,2 +1,2 @@
 Task list:
-- [ ] add 7.0 compatilibty
+- [x] add 7.0 compatilibty

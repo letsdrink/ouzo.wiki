@@ -1,5 +1,5 @@
 Task list:
-- [ ] PHP 7.0: exception handling
+- [ ] PHP 7.0: exception handling #237
 - [ ] PHP 7.0: add types where possible
 - [ ] Add missing PHPDOC for parameters
 - [ ] Drop PHP 5.3 support: change array syntax

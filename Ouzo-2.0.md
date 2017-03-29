@@ -4,7 +4,7 @@ Task list:
 - [ ] PHP 7.0: add types where possible
 - [ ] Add missing PHPDOC for parameters
 - [ ] Drop PHP 5.3 support: change array syntax
-- [ ] Drop PHP 5.3 support: replace string class reference with ::class.
+- [ ] [MS] Drop PHP 5.3 support: replace string class reference with ::class.
 - [ ] Fix ORM documentation (class, model).
 - [X] Fix Logger when using multiple "instances" [#224](https://github.com/letsdrink/ouzo/issues/224)
 - [ ] Make Logger PSR-3 compatible[#137](https://github.com/letsdrink/ouzo/issues/137)

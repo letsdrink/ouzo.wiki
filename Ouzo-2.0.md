@@ -13,5 +13,5 @@ Task list:
 - [x] [BB] Model::where error handling [#196](https://github.com/letsdrink/ouzo/issues/196)
 - [X] [AO] Add command auto loader [#118](https://github.com/letsdrink/ouzo/issues/118)
 - [ ] Update ouzo-app to latest version
-- [ ] constructor injection [#265](https://github.com/letsdrink/ouzo/issues/265)
+- [x] [BB] Constructor injection [#265](https://github.com/letsdrink/ouzo/issues/265)
 - [ ] after all of those push to goodies all changes

@@ -1,6 +1,6 @@
 Task list:
 - [x] Branch current version as 1.x
-- [ ] PHP 7.0: exception handling [#237](https://github.com/letsdrink/ouzo/issues/237)
+- [ ] [MW] PHP 7.0: exception handling [#237](https://github.com/letsdrink/ouzo/issues/237)
 - [ ] PHP 7.0: add types where possible
 - [ ] [PO] Add missing PHPDOC for parameters
 - [X] [AO] Drop PHP 5.3 support: change array syntax

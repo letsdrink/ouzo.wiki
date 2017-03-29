@@ -1,5 +1,5 @@
 Task list:
-- [ ] Branch current version as 1.x
+- [x] Branch current version as 1.x
 - [ ] PHP 7.0: exception handling [#237](https://github.com/letsdrink/ouzo/issues/237)
 - [ ] PHP 7.0: add types where possible
 - [ ] [PO] Add missing PHPDOC for parameters

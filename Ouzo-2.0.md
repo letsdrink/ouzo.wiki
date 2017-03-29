@@ -7,7 +7,7 @@ Task list:
 - [ ] [MS] Drop PHP 5.3 support: replace string class reference with ::class.
 - [ ] Fix ORM documentation (class, model).
 - [X] Fix Logger when using multiple "instances" [#224](https://github.com/letsdrink/ouzo/issues/224)
-- [ ] [GG] Make Logger PSR-3 compatible [#137](https://github.com/letsdrink/ouzo/issues/137)
+- [x] [GG] Make Logger PSR-3 compatible [#137](https://github.com/letsdrink/ouzo/issues/137)
 - [x] [BB] Add Serializable interface to Model [#203](https://github.com/letsdrink/ouzo/issues/203)
 - [ ] Improve routes performance [#210](https://github.com/letsdrink/ouzo/issues/210)
 - [x] [BB] Model::where error handling [#196](https://github.com/letsdrink/ouzo/issues/196)

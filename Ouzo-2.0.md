@@ -11,7 +11,7 @@ Task list:
 - [x] [BB] Add Serializable interface to Model [#203](https://github.com/letsdrink/ouzo/issues/203)
 - [ ] Improve routes performance [#210](https://github.com/letsdrink/ouzo/issues/210)
 - [x] [BB] Model::where error handling [#196](https://github.com/letsdrink/ouzo/issues/196)
-- [ ] [AO] Add command auto loader [#118](https://github.com/letsdrink/ouzo/issues/118)
+- [X] [AO] Add command auto loader [#118](https://github.com/letsdrink/ouzo/issues/118)
 - [ ] Update ouzo-app to latest version
 - [ ] constructor injection [#265](https://github.com/letsdrink/ouzo/issues/265)
 - [ ] after all of those push to goodies all changes

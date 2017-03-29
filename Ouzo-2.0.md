@@ -10,7 +10,7 @@ Task list:
 - [ ] [GG] Make Logger PSR-3 compatible[#137](https://github.com/letsdrink/ouzo/issues/137)
 - [x] [BB] Add Serializable interface to Model [#203](https://github.com/letsdrink/ouzo/issues/203)
 - [ ] Improve routes performance [#210](https://github.com/letsdrink/ouzo/issues/210)
-- [ ] [BB] Model::where error handling [#196](https://github.com/letsdrink/ouzo/issues/196)
+- [x] [BB] Model::where error handling [#196](https://github.com/letsdrink/ouzo/issues/196)
 - [ ] [AO] Add command auto loader [#118](https://github.com/letsdrink/ouzo/issues/118)
 - [ ] Update ouzo-app to latest version
 - [ ] constructor injection [#265](https://github.com/letsdrink/ouzo/issues/265)

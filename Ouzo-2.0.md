@@ -8,7 +8,7 @@ Task list:
 - [ ] Fix ORM documentation (class, model).
 - [X] Fix Logger when using multiple "instances" [#224](https://github.com/letsdrink/ouzo/issues/224)
 - [ ] Make Logger PSR-3 compatible[#137](https://github.com/letsdrink/ouzo/issues/137)
-- [ ] [BB] Add Serializable interface to Model [#203](https://github.com/letsdrink/ouzo/issues/203)
+- [x] [BB] Add Serializable interface to Model [#203](https://github.com/letsdrink/ouzo/issues/203)
 - [ ] Improve routes performance [#210](https://github.com/letsdrink/ouzo/issues/210)
 - [ ] Model::where error handling [#196](https://github.com/letsdrink/ouzo/issues/196)
 - [ ] [AO] Add command auto loader [#118](https://github.com/letsdrink/ouzo/issues/118)

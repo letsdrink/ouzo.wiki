@@ -2,8 +2,8 @@ Task list:
 - [ ] Branch current version as 1.x
 - [ ] PHP 7.0: exception handling [#237](https://github.com/letsdrink/ouzo/issues/237)
 - [ ] PHP 7.0: add types where possible
-- [ ] [PO] Add missing PHPDOC for parameters
-- [ ] Drop PHP 5.3 support: change array syntax
+- [ ] Add missing PHPDOC for parameters
+- [ ] Drop PHP 5.3 support: change array syntax - andrzejo
 - [ ] [MS] Drop PHP 5.3 support: replace string class reference with ::class.
 - [ ] Fix ORM documentation (class, model).
 - [X] Fix Logger when using multiple "instances" [#224](https://github.com/letsdrink/ouzo/issues/224)
